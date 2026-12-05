@@ -4,6 +4,22 @@ body.legal-page .page-curtain {
   display: none !important;
 }
 
+body.legal-page .cursor-ring,
+body.legal-page .cursor-dot,
+body.legal-page .cursor-spark {
+  display: none !important;
+}
+html.cursor-ready body.legal-page,
+html.cursor-ready body.legal-page a,
+html.cursor-ready body.legal-page button,
+html.cursor-ready body.legal-page [role="button"] {
+  cursor: auto !important;
+}
+html.cursor-ready body.legal-page a,
+html.cursor-ready body.legal-page button {
+  cursor: pointer !important;
+}
+
 body.legal-page .nav-inner {
   background: var(--nav-bg);
   -webkit-backdrop-filter: none;
