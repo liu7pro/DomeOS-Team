@@ -20,10 +20,10 @@
   })();
 </script>
 <style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
-<link rel="stylesheet" href="assets/style.css?v=11" />
+<link rel="stylesheet" href="assets/style.css?v=12" />
 <link rel="stylesheet" href="assets/theme.css?v=11" />
 <link rel="stylesheet" href="assets/evolve.css?v=3" />
-<link rel="stylesheet" href="assets/legal-quiet.css?v=3" />
+<link rel="stylesheet" href="assets/legal-quiet.css?v=4" />
 </head>
 <body class="legal-page">
 
@@ -71,20 +71,27 @@
   </div>
 </header>
 
+<div class="legal-toc-scrim" id="legalTocScrim" aria-hidden="true" hidden></div>
+<nav class="legal-toc" id="legalToc" aria-label="页面目录">
+  <span class="legal-toc-heading">页面目录</span>
+  <a href="#team">社区规范</a>
+  <a href="#soto">Soto Player-Community</a>
+  <a href="#legspcpd">LegspCpd 镜像站</a>
+  <a href="#sites">官网说明</a>
+  <a href="#ai">Dome AI 协议与隐私</a>
+  <a href="#closing">适用范围与鸣谢</a>
+</nav>
+<button class="legal-toc-toggle" id="legalTocToggle" type="button" aria-controls="legalToc" aria-expanded="false" aria-label="打开页面目录" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="2.5" cy="6" r=".6" fill="currentColor" stroke="none"/><circle cx="2.5" cy="12" r=".6" fill="currentColor" stroke="none"/><circle cx="2.5" cy="18" r=".6" fill="currentColor" stroke="none"/></svg>
+  <span>目录</span>
+</button>
+
 <main>
   <section class="legal-hero">
     <div class="container">
       <span class="eyebrow">Legal</span>
       <h1>用户协议与隐私政策</h1>
       <p>适用于 DomeOS Team 旗下 FireflyOS、DomeOS-Next、Dome AI、Soto Player-Community 等全部产品及配套服务；请按实际使用的产品阅读对应章节。</p>
-      <nav class="legal-toc" aria-label="目录">
-        <a href="#team">社区规范</a>
-        <a href="#soto">Soto Player-Community</a>
-        <a href="#legspcpd">LegspCpd 镜像站</a>
-        <a href="#sites">官网说明</a>
-        <a href="#ai">Dome AI 协议与隐私</a>
-        <a href="#closing">结语与鸣谢</a>
-      </nav>
     </div>
   </section>
 
@@ -693,6 +700,6 @@
   </div>
 </footer>
 
-<script src="assets/main.js?v=13"></script>
+<script src="assets/main.js?v=15"></script>
 </body>
 </html>

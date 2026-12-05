@@ -57,13 +57,8 @@ body.legal-page .nav-actions .btn-sm:hover {
   box-shadow: none !important;
 }
 
-body.legal-page .legal-toc a,
 body.legal-page .back-top {
   transition: none;
-}
-body.legal-page .legal-toc a:hover {
-  background: transparent;
-  border-color: var(--border);
 }
 body.legal-page .scroll-progress {
   display: none !important;

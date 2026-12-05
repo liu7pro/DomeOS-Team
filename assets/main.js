@@ -101,6 +101,161 @@
     revealItems.forEach(function (el) { el.classList.add("in"); });
   }
 
+  /* ---------------- 页面文字动效：分段浮入 + 标题逐字出现 ---------------- */
+  var reduceTextMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceTextMotion) {
+    var textTargets = Array.prototype.slice.call(document.querySelectorAll(
+      "main h1, main h2, main h3, main p, main li, main blockquote, main td, main th"
+    ));
+
+    function splitMotionHeading(heading) {
+      var fullText = heading.textContent.replace(/\s+/g, " ").trim();
+      var walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      var charIndex = 0;
+
+      nodes.forEach(function (node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return;
+        var fragment = document.createDocumentFragment();
+        var characters = Array.from(node.nodeValue);
+        for (var i = 0; i < characters.length; i++) {
+          var character = characters[i];
+          if (/\s/.test(character)) {
+            fragment.appendChild(document.createTextNode(character));
+          } else {
+            var letter = document.createElement("span");
+            letter.className = "motion-char";
+            letter.setAttribute("aria-hidden", "true");
+            letter.style.setProperty("--char-delay", (charIndex * 16) + "ms");
+            letter.textContent = character;
+            fragment.appendChild(letter);
+            charIndex++;
+          }
+        }
+        node.parentNode.replaceChild(fragment, node);
+      });
+
+      heading.setAttribute("aria-label", fullText);
+      heading.classList.add("text-heading-motion");
+    }
+
+    var motionGroups = new Map();
+    textTargets.forEach(function (el) {
+      if (el.matches("h1, h2")) splitMotionHeading(el);
+      el.classList.add("text-motion");
+      var group = el.closest("section") || el.parentElement;
+      var groupIndex = motionGroups.get(group) || 0;
+      el.style.setProperty("--motion-delay", Math.min(groupIndex * 32, 192) + "ms");
+      motionGroups.set(group, groupIndex + 1);
+    });
+
+    if (textTargets.length) {
+      document.documentElement.classList.add("text-motion-ready");
+      if ("IntersectionObserver" in window) {
+        var textIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("text-in");
+              textIO.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: "0px 0px -5% 0px", threshold: 0.04 });
+        textTargets.forEach(function (el) { textIO.observe(el); });
+      } else {
+        textTargets.forEach(function (el) { el.classList.add("text-in"); });
+      }
+    }
+  }
+
+  /* ---------------- 页面目录悬浮框与手机侧滑 ---------------- */
+  var legalToc = document.getElementById("legalToc");
+  var legalTocToggle = document.getElementById("legalTocToggle");
+  var legalTocScrim = document.getElementById("legalTocScrim");
+  if (legalToc && legalTocToggle && legalTocScrim) {
+    document.body.classList.add("legal-toc-ready");
+    legalTocToggle.hidden = false;
+    legalTocScrim.hidden = false;
+
+    function setLegalTocOpen(open, restoreFocus) {
+      legalToc.classList.toggle("is-open", open);
+      legalTocScrim.classList.toggle("is-open", open);
+      legalToc.setAttribute("aria-hidden", String(!open));
+      legalTocScrim.setAttribute("aria-hidden", String(!open));
+      legalTocToggle.setAttribute("aria-expanded", String(open));
+      legalTocToggle.setAttribute("aria-label", open ? "关闭页面目录" : "打开页面目录");
+      if ("inert" in legalToc) legalToc.inert = !open;
+      if (restoreFocus) legalTocToggle.focus();
+    }
+
+    legalToc.setAttribute("aria-hidden", "true");
+    if ("inert" in legalToc) legalToc.inert = true;
+    legalTocToggle.addEventListener("click", function () {
+      setLegalTocOpen(!legalToc.classList.contains("is-open"), true);
+    });
+    legalTocScrim.addEventListener("click", function () { setLegalTocOpen(false, false); });
+    legalToc.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setLegalTocOpen(false, false);
+    });
+    document.addEventListener("click", function (event) {
+      if (!legalToc.classList.contains("is-open")) return;
+      if (legalToc.contains(event.target) || legalTocToggle.contains(event.target)) return;
+      setLegalTocOpen(false, false);
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && legalToc.classList.contains("is-open")) setLegalTocOpen(false, true);
+    });
+
+    var touchOrigin = null;
+    document.addEventListener("touchstart", function (event) {
+      if (event.touches.length !== 1) { touchOrigin = null; return; }
+      var touch = event.touches[0];
+      touchOrigin = { x: touch.clientX, y: touch.clientY, inMenu: legalToc.contains(event.target) };
+    }, { passive: true });
+    document.addEventListener("touchmove", function (event) {
+      if (!touchOrigin || event.touches.length !== 1) return;
+      var touch = event.touches[0];
+      var deltaX = touch.clientX - touchOrigin.x;
+      var deltaY = Math.abs(touch.clientY - touchOrigin.y);
+      var menuOpen = legalToc.classList.contains("is-open");
+      var horizontalMenuGesture = (!menuOpen && touchOrigin.x <= 28 && deltaX > 0) ||
+        (menuOpen && touchOrigin.inMenu && deltaX < 0);
+      if (horizontalMenuGesture && Math.abs(deltaX) > 12 && Math.abs(deltaX) > deltaY) event.preventDefault();
+    }, { passive: false });
+    document.addEventListener("touchend", function (event) {
+      if (!touchOrigin || !event.changedTouches.length) return;
+      var touch = event.changedTouches[0];
+      var deltaX = touch.clientX - touchOrigin.x;
+      var deltaY = Math.abs(touch.clientY - touchOrigin.y);
+      var menuOpen = legalToc.classList.contains("is-open");
+      if (deltaY < 64 && !menuOpen && touchOrigin.x <= 28 && deltaX > 64) {
+        setLegalTocOpen(true, false);
+      } else if (deltaY < 64 && menuOpen && touchOrigin.inMenu && deltaX < -64) {
+        setLegalTocOpen(false, false);
+      }
+      touchOrigin = null;
+    }, { passive: true });
+    document.addEventListener("touchcancel", function () { touchOrigin = null; }, { passive: true });
+
+    var tocLinks = Array.prototype.slice.call(legalToc.querySelectorAll('a[href^="#"]'));
+    var tocSections = tocLinks.map(function (link) {
+      return document.getElementById(link.getAttribute("href").slice(1));
+    }).filter(Boolean);
+    if ("IntersectionObserver" in window && tocSections.length) {
+      var activeTocIO = new IntersectionObserver(function (entries) {
+        var visible = entries.filter(function (entry) { return entry.isIntersecting; });
+        if (!visible.length) return;
+        visible.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+        var activeId = visible[0].target.id;
+        tocLinks.forEach(function (link) {
+          if (link.getAttribute("href") === "#" + activeId) link.setAttribute("aria-current", "location");
+          else link.removeAttribute("aria-current");
+        });
+      }, { rootMargin: "-18% 0px -70% 0px", threshold: 0 });
+      tocSections.forEach(function (section) { activeTocIO.observe(section); });
+    }
+  }
+
   document.querySelectorAll(".card").forEach(function (card) {
     card.addEventListener("pointermove", function (e) {
       var rect = card.getBoundingClientRect();

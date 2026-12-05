@@ -15,6 +15,19 @@
     text-align: center;
   }
   .wrap { padding: 40px 24px; }
+  .wrap > * {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    animation: pageTextIn .85s cubic-bezier(.16, 1, .3, 1) both;
+  }
+  .wrap > :nth-child(1) { animation-delay: 80ms; }
+  .wrap > :nth-child(2) { animation-delay: 160ms; }
+  .wrap > :nth-child(3) { animation-delay: 250ms; }
+  .wrap > :nth-child(4) { animation-delay: 340ms; }
+  .wrap > :nth-child(5) { animation-delay: 430ms; }
+  @keyframes pageTextIn {
+    to { opacity: 1; transform: none; }
+  }
   img { width: 56px; height: 56px; margin: 0 auto 26px; border-radius: 16px; }
   .code {
     font-size: clamp(72px, 16vw, 132px); font-weight: 760; line-height: 1;
@@ -30,6 +43,9 @@
     border-radius: 999px; font-size: 14px; font-weight: 600;
     color: #06101c; background: linear-gradient(135deg, #4aa8ff, #9b8cff);
     text-decoration: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .wrap > * { opacity: 1; transform: none; animation: none; }
   }
 </style>
 <link rel="stylesheet" href="/DomeOS-Team/assets/glass-finish.css?v=1">
