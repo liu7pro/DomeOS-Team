@@ -39,4 +39,119 @@ html[data-color-mode="light"] body > .wrap {
   border-color: rgba(255,255,255,.86);
   box-shadow: 0 28px 76px -48px rgba(30,55,90,.26), inset 0 1px 0 rgba(255,255,255,.96);
 }
+
+/* Full-screen glass atmosphere for the 404 page. */
+body.glass-error-page {
+  --error-glow: rgba(226, 90, 51, .25);
+  --error-glow-alt: rgba(217, 154, 62, .20);
+  --error-accent: #e25a33;
+  --error-accent-2: #d99a3e;
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(48% 44% at 17% 18%, var(--error-glow), transparent 72%),
+    radial-gradient(42% 40% at 85% 82%, var(--error-glow-alt), transparent 74%),
+    radial-gradient(70% 58% at 50% 48%, rgba(255,255,255,.045), transparent 74%),
+    #0e0b08;
+}
+body.glass-error-page::before,
+body.glass-error-page::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+body.glass-error-page::before {
+  z-index: 0;
+  inset: -18%;
+  background:
+    radial-gradient(ellipse at 28% 34%, var(--error-glow), transparent 42%),
+    radial-gradient(ellipse at 74% 68%, var(--error-glow-alt), transparent 44%);
+  filter: blur(58px);
+  opacity: .9;
+  animation: glass-error-drift 22s ease-in-out infinite alternate;
+}
+body.glass-error-page::after {
+  z-index: 1;
+  background-image:
+    linear-gradient(118deg, transparent 18%, rgba(255,255,255,.13) 48%, transparent 72%),
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size: 220% 100%, 72px 72px, 72px 72px;
+  mask-image: radial-gradient(ellipse at center, #000 8%, rgba(0,0,0,.7) 58%, transparent 100%);
+  opacity: .55;
+  animation: glass-error-sheen 18s ease-in-out infinite alternate;
+}
+body.glass-error-page > .wrap {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  overflow: hidden;
+  border-color: rgba(255,255,255,.30);
+  background-color: rgba(255,255,255,.085);
+  background-image: linear-gradient(145deg, rgba(255,255,255,.20), rgba(255,255,255,.035) 48%, rgba(226,90,51,.08) 76%, rgba(255,255,255,.10));
+  -webkit-backdrop-filter: blur(34px) saturate(180%);
+  backdrop-filter: blur(34px) saturate(180%);
+  box-shadow: 0 34px 100px -42px rgba(0,0,0,.68), inset 0 1px 0 rgba(255,255,255,.42), inset 0 -1px 0 rgba(0,0,0,.20);
+}
+body.glass-error-page > .wrap::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(112deg, transparent 14%, rgba(255,255,255,.12) 46%, transparent 70%);
+  background-size: 220% 100%;
+  pointer-events: none;
+  animation: glass-error-panel-sheen 14s ease-in-out infinite;
+}
+body.glass-error-page > .wrap > * { position: relative; z-index: 1; }
+body.glass-error-page > .wrap:hover {
+  border-color: rgba(255,255,255,.46);
+  box-shadow: 0 38px 112px -40px rgba(0,0,0,.72), inset 0 1px 0 rgba(255,255,255,.52), inset 0 -1px 0 rgba(0,0,0,.18);
+}
+body.glass-error-page > .wrap a {
+  border: 1px solid rgba(255,255,255,.34);
+  background-image: radial-gradient(180px circle at 22% 0%, rgba(255,255,255,.44), transparent 72%), linear-gradient(135deg, var(--error-accent), var(--error-accent-2));
+  box-shadow: 0 12px 34px var(--error-glow), inset 0 1px 0 rgba(255,255,255,.28);
+  transition: transform .25s ease, filter .25s ease, box-shadow .25s ease;
+}
+body.glass-error-page > .wrap a:hover {
+  transform: translateY(-2px);
+  filter: saturate(1.12) brightness(1.04);
+  box-shadow: 0 18px 40px var(--error-glow), inset 0 1px 0 rgba(255,255,255,.42);
+}
+html[data-color-mode="light"] body.glass-error-page {
+  background:
+    radial-gradient(48% 44% at 17% 18%, rgba(226,90,51,.17), transparent 72%),
+    radial-gradient(42% 40% at 85% 82%, rgba(217,154,62,.16), transparent 74%),
+    radial-gradient(70% 58% at 50% 48%, rgba(255,255,255,.7), transparent 74%),
+    #f6efe2;
+}
+html[data-color-mode="light"] body.glass-error-page > .wrap {
+  border-color: rgba(255,255,255,.88);
+  background-color: rgba(255,255,255,.38);
+  background-image: linear-gradient(145deg, rgba(255,255,255,.84), rgba(255,255,255,.32) 48%, rgba(255,220,196,.30) 76%, rgba(255,255,255,.68));
+  box-shadow: 0 34px 96px -42px rgba(78,47,34,.22), inset 0 1px 0 rgba(255,255,255,.98);
+}
+@keyframes glass-error-drift {
+  from { transform: translate3d(-1.5%, -1%, 0) scale(.98); }
+  to { transform: translate3d(1.5%, 1%, 0) scale(1.04); }
+}
+@keyframes glass-error-sheen {
+  from { background-position: 110% 0, 0 0, 0 0; }
+  to { background-position: -20% 0, 0 0, 0 0; }
+}
+@keyframes glass-error-panel-sheen {
+  from { background-position: 120% 0; }
+  to { background-position: -20% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.glass-error-page::before,
+  body.glass-error-page::after,
+  body.glass-error-page > .wrap::before { animation: none; }
+}
 @media (prefers-reduced-motion: reduce) { :is(.showcase, .spec-row, .card, .version-card, .product-card, .member, .quote, .cta-panel, .legal-toc, .legal-section, .about-intro, .about-contact-block, .about-join, .link-grid a, .about-meta span, .hero-badge, .hero-chips span) { transition: none; } }
