@@ -1,0 +1,56 @@
+/* Keep the legal document plain and still; retain its existing layout. */
+body.legal-page .bg-scene,
+body.legal-page .page-curtain {
+  display: none !important;
+}
+
+body.legal-page .nav-inner {
+  background: var(--nav-bg);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+  transition: none;
+}
+body.legal-page .site-header.scrolled .nav-inner {
+  background: var(--nav-bg-solid);
+  box-shadow: none;
+}
+body.legal-page .nav-inner::before,
+body.legal-page .nav-inner::after,
+body.legal-page .brand::after,
+body.legal-page .nav-hover,
+body.legal-page .btn::after {
+  display: none !important;
+}
+body.legal-page .nav-actions .btn-sm {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none !important;
+  transition: none;
+}
+body.legal-page .nav-actions .btn-sm:hover {
+  transform: none;
+  filter: none;
+  box-shadow: none !important;
+}
+
+body.legal-page .legal-toc a,
+body.legal-page .back-top {
+  transition: none;
+}
+body.legal-page .legal-toc a:hover {
+  background: transparent;
+  border-color: var(--border);
+}
+body.legal-page .scroll-progress {
+  display: none !important;
+}
+body.legal-page .back-top {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+body.legal-page .back-top:hover {
+  box-shadow: none;
+  transform: none;
+}

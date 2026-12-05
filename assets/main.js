@@ -116,6 +116,7 @@
 
 /* ---------- 自定义光标（参考 Moonshot） ---------- */
 (function () {
+  if (document.body.classList.contains('legal-page')) return;
   if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
