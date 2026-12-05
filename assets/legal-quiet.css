@@ -19,6 +19,13 @@ html.cursor-ready body.legal-page a,
 html.cursor-ready body.legal-page button {
   cursor: pointer !important;
 }
+body.legal-page .card::after,
+body.legal-page .card:hover::after {
+  display: none !important;
+}
+body.legal-page .card:hover {
+  box-shadow: none !important;
+}
 
 body.legal-page .nav-inner {
   background: var(--nav-bg);
