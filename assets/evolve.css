@@ -250,6 +250,8 @@ html[data-color-mode="light"] .site-header.scrolled .nav-inner {
   line-height: 1.06;
 }
 .section-sub { max-width: 600px; }
+.section-sub a { color: var(--accent); font-weight: 600; white-space: nowrap; transition: color .2s; }
+.section-sub a:hover { color: var(--accent-2); }
 
 /* ---------- 卡片 ---------- */
 .grid-3 { counter-reset: card; }
