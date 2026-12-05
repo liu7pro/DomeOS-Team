@@ -54,11 +54,21 @@
     toggle.addEventListener("click", function () {
       var open = links.classList.toggle("open");
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "关闭菜单" : "打开菜单");
     });
     links.addEventListener("click", function (e) {
       if (e.target.closest("a")) {
         links.classList.remove("open");
         toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "打开菜单");
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && links.classList.contains("open")) {
+        links.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "打开菜单");
+        toggle.focus();
       }
     });
   }
@@ -66,7 +76,7 @@
   var navHover = links ? links.querySelector(".nav-hover") : null;
   if (links && navHover) {
     var movePill = function (link) {
-      if (!link || window.matchMedia("(max-width: 760px)").matches) return;
+      if (!link || window.matchMedia("(max-width: 820px)").matches) return;
       navHover.style.setProperty("--pill-x", link.offsetLeft + "px");
       navHover.style.setProperty("--pill-w", link.offsetWidth + "px");
       links.classList.add("pill-on");

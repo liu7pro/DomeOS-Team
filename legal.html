@@ -7,6 +7,25 @@
 <meta name="description" content="DomeOS Team 旗下 FireflyOS、DomeOS-Next、Dome AI、Soto Player-Community 等产品与配套服务的统一说明，包含团队规范及分产品条款。" />
 <meta name="theme-color" content="#0e0b08" id="themeColor" />
 <meta name="color-scheme" content="dark light" />
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://liu7pro.github.io/DomeOS-Team/legal.html" />
+<link rel="alternate" hreflang="zh-CN" href="https://liu7pro.github.io/DomeOS-Team/legal.html" />
+<link rel="alternate" hreflang="en" href="https://liu7pro.github.io/DomeOS-Team/en/legal.html" />
+<link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Team/legal.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="DomeOS Team" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:url" content="https://liu7pro.github.io/DomeOS-Team/legal.html" />
+<meta property="og:title" content="DomeOS Team 产品说明、用户协议与隐私政策" />
+<meta property="og:description" content="适用于 DomeOS Team 旗下 FireflyOS、DomeOS-Next、Dome AI、Soto Player-Community 等产品与配套服务的统一说明，包含团队规范及分产品条款。" />
+<meta property="og:image" content="https://liu7pro.github.io/DomeOS-Team/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="DomeOS Team — 用户协议与隐私政策" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="DomeOS Team 产品说明、用户协议与隐私政策" />
+<meta name="twitter:description" content="适用于 DomeOS Team 旗下全部产品与配套服务的统一说明，包含团队规范及分产品条款。" />
+<meta name="twitter:image" content="https://liu7pro.github.io/DomeOS-Team/assets/og-image.png" />
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
 <script>
   (function () {
@@ -20,12 +39,15 @@
   })();
 </script>
 <style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
-<link rel="stylesheet" href="assets/style.css?v=11" />
-<link rel="stylesheet" href="assets/theme.css?v=11" />
-<link rel="stylesheet" href="assets/evolve.css?v=3" />
+<link rel="stylesheet" href="assets/style.css?v=12" />
+<link rel="stylesheet" href="assets/theme.css?v=12" />
+<link rel="stylesheet" href="assets/evolve.css?v=4" />
 <link rel="stylesheet" href="assets/legal-quiet.css?v=3" />
+<link rel="stylesheet" href="assets/polish.css?v=1" />
 </head>
 <body class="legal-page">
+
+<a class="skip-link" href="#main">跳到主内容</a>
 
 <div class="page-curtain" aria-hidden="true"></div>
 
@@ -48,7 +70,7 @@
       <a href="index.html#products">作品</a>
       <a href="index.html#people">关于</a>
       <a href="index.html#contact">联系</a>
-      <a class="nav-privacy" href="legal.html" aria-label="用户协议与隐私政策">
+      <a class="nav-privacy" href="legal.html" aria-label="用户协议与隐私政策" aria-current="page">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.6-8 9.5C7.4 20.6 4 16.5 4 12V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
         隐私
       </a>
@@ -64,31 +86,41 @@
         </svg>
       </button>
       <a class="btn btn-primary btn-sm" href="index.html#products">认识作品</a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-expanded="false">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="legal-hero">
     <div class="container">
       <span class="eyebrow">Legal</span>
       <h1>用户协议与隐私政策</h1>
       <p>适用于 DomeOS Team 旗下 FireflyOS、DomeOS-Next、Dome AI、Soto Player-Community 等全部产品及配套服务；请按实际使用的产品阅读对应章节。</p>
+      <div class="legal-meta">
+        <span>适用产品：FireflyOS · DomeOS-Next · Dome AI · Soto Player-Community</span>
+        <span>本页更新时间：2026 年 12 月 5 日</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container legal-layout">
+    <aside class="legal-aside">
+      <p class="legal-aside-title">目录</p>
       <nav class="legal-toc" aria-label="目录">
         <a href="#team">社区规范</a>
         <a href="#soto">Soto Player-Community</a>
         <a href="#legspcpd">LegspCpd 镜像站</a>
         <a href="#sites">官网说明</a>
         <a href="#ai">Dome AI 协议与隐私</a>
+        <a href="#ai-terms">Dome AI · 第一部分 用户协议</a>
+        <a href="#ai-privacy">Dome AI · 第二部分 隐私政策</a>
+        <a href="#ai-appendix">Dome AI · 附录 数据流向</a>
         <a href="#closing">结语与鸣谢</a>
       </nav>
-    </div>
-  </section>
-
-  <div class="container">
+    </aside>
     <article class="legal-doc">
 <section id="team" class="legal-section">
 <h2>DomeOS Team 社区规范</h2>
@@ -270,7 +302,7 @@
 <li><strong>第一部分：用户协议</strong>——约定您与开发者之间的权利义务、使用规则和责任边界。</li>
 <li><strong>第二部分：隐私政策</strong>——说明本软件如何处理您的信息，以及信息何时会离开您的设备。</li>
 </ul>
-<h2>第一部分 用户协议</h2>
+<h2 id="ai-terms">第一部分 用户协议</h2>
 <h3>一、定义</h3>
 <p>1.1 <strong>“本软件”</strong>：指 Dome AI 桌面客户端程序、随附文件、安装包及其后续版本。</p>
 <p>1.2 <strong>“开发者”</strong>：指本软件的著作权人、维护者及开源贡献者。本软件由 DomeOS Team 维护，具体运营主体以软件发布页面载明的信息为准。</p>
@@ -365,7 +397,7 @@
 <li>Issue 页面：<code>https://github.com/liu7pro/DomeOS-AI-Agent-with-WinUI-3/issues</code></li>
 </ul>
 <p>开发者会在合理期限内回复，但不承诺具体的响应时间。请注意，Issue 页面是公开的，请勿在其中提交 API 密钥、个人信息或其他敏感内容。</p>
-<h2>第二部分 隐私政策</h2>
+<h2 id="ai-privacy">第二部分 隐私政策</h2>
 <h3>一、概述</h3>
 <p>1.1 本软件是一款<strong>本地优先（local-first）</strong>的桌面工具。开发者不运营用于收集用户数据的服务器，本软件不包含统计埋点、广告、用户画像或自动上传日志的组件。</p>
 <p>1.2 本软件处理的信息主要分为两类：</p>
@@ -531,7 +563,7 @@
 <li>用户交流群：<code>https://qm.qq.com/q/p09Youiwko</code>（社区交流渠道，不作为正式法律通知渠道）</li>
 </ul>
 <p>请在联系时避免发送 API 密钥、身份证件、聊天记录原文或其他敏感个人信息。开发者会在合理期限内回复。</p>
-<h2>附录：第三方服务与数据流向一览</h2>
+<h2 id="ai-appendix">附录：第三方服务与数据流向一览</h2>
 <table>
 <thead><tr>
 <th>场景</th>
@@ -640,6 +672,7 @@
 <p>未来，可期。</p>
 <p>——wslaoliu7a</p>
 </section>
+<p class="legal-footnote">英文版本：<a href="en/legal.html" hreflang="en">DomeOS Team — Terms of Use and Privacy Policy</a>。如中英文表述存在差异，以中文版本为准。</p>
     </article>
   </div>
 </main>
@@ -680,9 +713,9 @@
     </div>
   </div>
   <div class="container footer-bottom">
-    <a class="footer-lang" href="en/index.html">
+    <a class="footer-lang" href="en/legal.html" hreflang="en" aria-label="切换到英文版">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18" /></svg>
-      中文（简体）
+      English
     </a>
     <div class="footer-legal">
       <a href="legal.html">隐私</a>

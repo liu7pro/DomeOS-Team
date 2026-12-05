@@ -1,47 +1,132 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-color-mode="dark">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>页面未找到 — DomeOS Team</title>
-<meta name="theme-color" content="#05060a" />
-<style>
-  html { background: #05060a; color-scheme: dark; }
-  body {
-    margin: 0; min-height: 100vh; display: grid; place-items: center;
-    font-family: "Segoe UI Variable Display", "Segoe UI", "Microsoft YaHei UI", sans-serif;
-    color: #eef1f7;
-    background: radial-gradient(ellipse 60% 50% at 50% 20%, rgba(74,168,255,.12), transparent 70%);
-    text-align: center;
-  }
-  .wrap { padding: 40px 24px; }
-  img { width: 56px; height: 56px; margin: 0 auto 26px; border-radius: 16px; }
-  .code {
-    font-size: clamp(72px, 16vw, 132px); font-weight: 760; line-height: 1;
-    letter-spacing: -0.06em;
-    background: linear-gradient(180deg, #fff 20%, #aecbff);
-    -webkit-background-clip: text; background-clip: text;
-    color: transparent; -webkit-text-fill-color: transparent;
-  }
-  h1 { margin: 16px 0 0; font-size: 20px; font-weight: 650; letter-spacing: -0.02em; }
-  p { margin: 10px 0 28px; font-size: 13.5px; color: #99a2b2; }
-  a {
-    display: inline-flex; align-items: center; height: 44px; padding: 0 24px;
-    border-radius: 999px; font-size: 14px; font-weight: 600;
-    color: #06101c; background: linear-gradient(135deg, #4aa8ff, #9b8cff);
-    text-decoration: none;
-  }
-</style>
-<link rel="stylesheet" href="/DomeOS-Team/assets/glass-finish.css?v=1">
+<meta name="description" content="你访问的页面不存在或已被移走。回到 DomeOS Team 首页，继续了解团队与作品。" />
+<meta name="theme-color" content="#0e0b08" id="themeColor" />
+<meta name="color-scheme" content="dark light" />
+<meta name="robots" content="noindex,follow" />
+<link rel="canonical" href="https://liu7pro.github.io/DomeOS-Team/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="DomeOS Team" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:url" content="https://liu7pro.github.io/DomeOS-Team/404.html" />
+<meta property="og:title" content="页面未找到 — DomeOS Team" />
+<meta property="og:description" content="你访问的地址不存在，或者页面已经被移走。" />
+<meta property="og:image" content="https://liu7pro.github.io/DomeOS-Team/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/DomeOS-Team/assets/logo.svg" type="image/svg+xml" />
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('team-theme');
+      var mode = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-color-mode', mode);
+    } catch (e) {}
+  })();
+</script>
+<style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
+<link rel="stylesheet" href="/DomeOS-Team/assets/style.css?v=12" />
+<link rel="stylesheet" href="/DomeOS-Team/assets/theme.css?v=12" />
+<link rel="stylesheet" href="/DomeOS-Team/assets/evolve.css?v=4" />
+<link rel="stylesheet" href="/DomeOS-Team/assets/glass-finish.css?v=1" />
+<link rel="stylesheet" href="/DomeOS-Team/assets/polish.css?v=1" />
 </head>
 <body>
-  <div class="wrap">
-    <img src="/DomeOS-Team/assets/logo.svg" alt="DomeOS Team" />
-    <div class="code">404</div>
-    <h1>这里没有页面</h1>
-    <p>你访问的地址不存在，或者页面已经被移走。</p>
-    <a href="/DomeOS-Team/">返回 DomeOS Team 首页</a>
+
+<a class="skip-link" href="#main">跳到主内容</a>
+
+<div class="page-curtain" aria-hidden="true"></div>
+
+<div class="bg-scene" aria-hidden="true">
+  <span class="orb o1"></span>
+  <span class="orb o2"></span>
+</div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="/DomeOS-Team/" aria-label="DomeOS Team 首页">
+      <img class="mark" src="/DomeOS-Team/assets/logo.svg" alt="" />
+      <span>DomeOS Team</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <span class="nav-hover" aria-hidden="true"></span>
+      <a href="https://liu7pro.github.io/FireflyOS/">FireflyOS</a>
+      <a href="https://liu7pro.github.io/DomeOS-Next/">DomeOS-Next</a>
+      <a href="https://liu7pro.github.io/DomeAI/">Dome AI</a>
+      <a href="/DomeOS-Team/index.html#products">作品</a>
+      <a href="/DomeOS-Team/about.html">关于</a>
+      <a href="/DomeOS-Team/index.html#contact">联系</a>
+      <a class="nav-privacy" href="/DomeOS-Team/legal.html" aria-label="用户协议与隐私政策">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.6-8 9.5C7.4 20.6 4 16.5 4 12V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
+        隐私
+      </a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色模式" aria-pressed="false">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" />
+        </svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z" />
+        </svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="/DomeOS-Team/index.html#products">认识作品</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
+</header>
+
+<main id="main">
+  <section class="err-page">
+    <div class="err-wrap">
+      <img class="err-logo" src="/DomeOS-Team/assets/logo.svg" alt="" width="56" height="56" />
+      <div class="err-code">404</div>
+      <h1 class="err-title">这里没有页面</h1>
+      <p class="err-text">你访问的地址不存在，或者页面已经被移走。可以回到首页，或从下面的常用链接继续浏览。</p>
+
+      <div class="err-actions">
+        <a class="btn btn-primary" href="/DomeOS-Team/">返回 DomeOS Team 首页</a>
+        <a class="btn btn-ghost" href="/DomeOS-Team/index.html#products">看看我们的作品</a>
+      </div>
+
+      <nav class="err-links" aria-label="常用链接">
+        <a href="/DomeOS-Team/about.html">关于团队</a>
+        <a href="/DomeOS-Team/legal.html">用户协议与隐私</a>
+        <a href="/DomeOS-Team/en/index.html" hreflang="en">English</a>
+        <a href="https://github.com/liu7pro/DomeOS-Team" target="_blank" rel="noopener">GitHub 仓库</a>
+        <a href="https://liu7pro.github.io/DomeOS-Next/">DomeOS-Next</a>
+        <a href="https://liu7pro.github.io/FireflyOS/">FireflyOS</a>
+      </nav>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer footer-mini">
+  <div class="container footer-bottom">
+    <a class="footer-lang" href="/DomeOS-Team/en/index.html" hreflang="en" aria-label="切换到英文版">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18" /></svg>
+      English
+    </a>
+    <div class="footer-legal">
+      <a href="/DomeOS-Team/legal.html">隐私</a>
+      <a href="/DomeOS-Team/legal.html">使用条款</a>
+      <a href="/DomeOS-Team/about.html">商标</a>
+      <a href="/DomeOS-Team/index.html">© <span id="year">2026</span> DomeOS Team</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/DomeOS-Team/assets/main.js?v=13"></script>
 <script src="/DomeOS-Team/assets/glass-pointer.js?v=1"></script>
 </body>
 </html>
