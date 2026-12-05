@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en" data-color-mode="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DomeOS Team Product Terms, User Agreements, and Privacy Policies</title>
+<meta name="description" content="Unified terms, privacy policies, and community guidelines for DomeOS Team products and services." />
+<meta name="theme-color" content="#0e0b08" id="themeColor" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('team-theme');
+      var mode = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-color-mode', mode);
+    } catch (e) {}
+  })();
+</script>
+<style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
+<link rel="stylesheet" href="../assets/style.css?v=13" />
+<link rel="stylesheet" href="../assets/theme.css?v=11" />
+<link rel="stylesheet" href="../assets/evolve.css?v=3" />
+<link rel="stylesheet" href="../assets/legal-quiet.css?v=4" />
+</head>
+<body class="legal-page">
+
+<div class="page-curtain" aria-hidden="true"></div>
+
+<div class="bg-scene" aria-hidden="true">
+  <span class="orb o1"></span>
+  <span class="orb o2"></span>
+</div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="DomeOS Team home">
+      <img class="mark" src="../assets/logo.svg" alt="" />
+      <span>DomeOS Team</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <span class="nav-hover" aria-hidden="true"></span>
+      <a href="https://liu7pro.github.io/FireflyOS/">FireflyOS</a>
+      <a href="https://liu7pro.github.io/DomeOS-Next/">DomeOS-Next</a>
+      <a href="https://liu7pro.github.io/DomeAI/">Dome AI</a>
+      <a href="index.html#products">Work</a>
+      <a href="index.html#people">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="nav-privacy" href="legal.html" aria-label="Terms and privacy policy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.6-8 9.5C7.4 20.6 4 16.5 4 12V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
+        Privacy
+      </a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode" aria-pressed="false">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" />
+        </svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z" />
+        </svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="index.html#products">Explore products</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="legal-toc-scrim" id="legalTocScrim" aria-hidden="true" hidden></div>
+<nav class="legal-toc" id="legalToc" aria-label="Table of contents">
+  <span class="legal-toc-heading">Table of contents</span>
+  <a href="#team">Community Guidelines</a>
+  <a href="#soto">Soto Player-Community</a>
+  <a href="#legspcpd">LegspCpd Mirror Site</a>
+  <a href="#sites">Official websites</a>
+  <a href="#ai">Dome AI Terms and Privacy</a>
+  <a href="#closing">Scope and acknowledgments</a>
+</nav>
+<button class="legal-toc-toggle" id="legalTocToggle" type="button" aria-controls="legalToc" aria-expanded="false" aria-label="Open table of contents" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="2.5" cy="6" r=".6" fill="currentColor" stroke="none"/><circle cx="2.5" cy="12" r=".6" fill="currentColor" stroke="none"/><circle cx="2.5" cy="18" r=".6" fill="currentColor" stroke="none"/></svg>
+  <span>Contents</span>
+</button>
+
+<main>
+  <section class="legal-hero">
+    <div class="container">
+      <span class="eyebrow">Legal</span>
+      <h1>Product Terms, User Agreements, and Privacy Policies</h1>
+      <p>This page applies to all DomeOS Team products and related services, including FireflyOS, DomeOS-Next, Dome AI, and Soto Player-Community. Please read the sections for the products you use.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <article class="legal-doc">
+<section id="team" class="legal-section">
+<h2>DomeOS Team Community Guidelines</h2>
+<p>This specification applies to the official community managed by DomeOS Team. Discussions about team products and other topics are welcome, but please be kind and protect your privacy and the privacy of others.</p>
+<h3>1. Respect and Safety</h3>
+<ul>
+<li>Do not harass, abuse, threaten, bully, discriminate against, spam, or defraud others, or post malicious links.</li>
+<li>Do not post pornographic or sexually explicit content, or any sexual content involving minors.</li>
+<li>Do not share another person’s contact or account information, private messages, photos, or other identifying information without their consent.</li>
+<li>Please abide by the rules and applicable laws of the platform you are on, and do not spread malware or induce others to execute unknown commands.</li>
+</ul>
+<h3>2. Discussion and moderation</h3>
+<p>The community welcomes discussions about our products as well as friendly everyday conversation. Depending on the circumstances, moderators may issue reminders, remove content, mute users, or remove users from the community. If you believe a moderation decision was mistaken, contact a moderator through the feedback channel below.</p>
+<h3>3. Download, Installation and Compatibility</h3>
+<p>Please obtain the installation package from the official product website and the channels published on its release page, and check the product name and version. Before installation or upgrade, please back up important files and read the system requirements of the corresponding version; customized systems and software cannot be guaranteed to be suitable for all devices. When encountering a black screen, failure to start, or abnormal data, please stop repeated installation or deletion operations and provide feedback through official channels to avoid data loss caused by reinstalling the system without confirmation.</p>
+<h3>4. Feedback and feature suggestions</h3>
+<p>Contact the team through the <a href="https://github.com/liu7pro/DomeOS-Team/issues">DomeOS Team issue tracker</a> or by email at <a href="mailto:DomeOS-Team@outlook.com">DomeOS-Team@outlook.com</a> or <a href="mailto:FireflyOS-Next@outlook.com">FireflyOS-Next@outlook.com</a>. Include the product name and version, Windows version, steps to reproduce, and any error message. Do not include passwords, access tokens, or unnecessary personal information. We evaluate suggestions based on feasibility and maintenance needs, and cannot promise to implement every suggestion.</p>
+</section>
+<section id="soto" class="legal-section">
+<h2>Soto Player-Community User Agreement and Disclaimer</h2>
+<p><strong>Version: v2.39 (Soto Player-Community &amp; DomeOS Team)</strong></p>
+<p><strong>Effective date: May 29, 2026</strong></p>
+<p><strong>Last updated: August 7, 2026</strong></p>
+<h3>0. Before reading:</h3>
+<p>Soto Player-Community does not support Windows 7 and Windows 8.1 and below systems. If you need to use it, please upgrade to version 14393.9234 and above.</p>
+<p>No compensation will be provided for property damage caused by the use of Soto Player-Community.</p>
+<p>Welcome to Soto Player-Community (hereinafter referred to as "the software"). This software is a free, open source, cross-platform desktop music player, developed based on SPlayer-Next. Before you download, install, copy, run or use the software in any way, please be sure to carefully read and fully understand the entire content of this agreement, especially the terms of exemption or limitation of liability, dispute resolution and applicable laws marked in bold or in other prominent ways.</p>
+<p>If you do not agree to any content of this agreement, please immediately stop installation and use and delete this software. Once you download, install or use this software, you are deemed to have read, understood and agreed to accept all the terms of this agreement. If you are a minor, please read and decide whether to use this software under the supervision of a guardian.</p>
+<p>*DomeOS Team refers to a team that streamlines and optimizes Windows. This application will exist in the system of DomeOS Team (the series with built-in Soto Player-Community: FireflyOS, DomeOS-Next, AlmightyOS). This application will not be built-in in 7/8.1.</p>
+<h3>1. Definitions</h3>
+<p>For ease of understanding, the following terms in this Agreement have the following meanings:</p>
+<ul>
+<li>"Developer": refers to the copyright holder and open source contributor of this software, namely GitHub user Fantasy-XY808 and project contributors; this software is based on the secondary development of SPlayer-Dev/SPlayer-Next, and the original upstream copyright belongs to imsyy and SPlayer-Dev organizations.</li>
+<li>"User"/"You": refers to the individual or organization who downloads, installs or uses this software.</li>
+<li>"Local content": refers to audio files stored locally on your own device or in a storage medium that you have access to.</li>
+<li>"Online Platform": refers to a public online music service platform independently operated by a third party.</li>
+<li>"Self-built media server": refers to media services such as Subsonic / Navidrome / OpenSubsonic / Airsonic / Gonic / LMS / Jellyfin / Emby that are deployed by you or have access to.</li>
+<li>"Third-party plug-ins"/"sound sources": refers to third-party scripts (including plug-ins compatible with the LX Music format) imported by you from local or network to expand the music capabilities of this software, which are developed and maintained by the third-party community.</li>
+</ul>
+<h3>2. Software nature and positioning</h3>
+<p>2.1 This software is a pure client-side tool software (Client-side Tool Software). Its core function is to decode, play, organize and manage audio files in your local device, and interact with the above-mentioned online platforms, self-built media servers or third-party plug-ins as a client under the premise of your active configuration.</p>
+<p>2.2 This software is released as an open source for the purpose of learning, technical research and exchange. It is not for profit. It does not accept any commercial cooperation, commercial donations or commercial authorization, nor does it provide guarantee or support for any commercial use.</p>
+<p>2.3 This software itself does not provide, store, cache (except for necessary local playback cache), or distribute any audio content resources, nor does it have built-in or preset any online platform accounts, third-party audio sources, or copyrighted content. This software is not a content provider, an information publishing platform, or a network storage service provider.</p>
+<p>2.4 All audio, cover, lyrics and other content in this software come from: 1. Your local content; 2. The online platform or self-built media server that you actively connect to; 3. The data returned by the third-party plug-in that you actively import. The developer does not make any guarantee and assumes no responsibility for the legality, accuracy, completeness, availability and timeliness of the above content.</p>
+<h3>3. Open Source License (AGPL-3.0)</h3>
+<p>3.1 This software is released under the license of GNU Affero General Public License v3.0 (AGPL-3.0). The full license text is found in the accompanying LICENSE file.</p>
+<p>3.2 When you use, copy, modify or redistribute this software, you must comply with all agreements of AGPL-3.0, including but not limited to:</p>
+<ul>
+<li>Retain the original copyright, license, and disclaimer notices;</li>
+<li>When distributing this software or its derivative works, provide the recipient with complete and buildable corresponding source code;</li>
+<li>Prominently mark the modifications;</li>
+<li>Do not impose additional restrictions that conflict with AGPL-3.0.</li>
+</ul>
+<p>3.3 Network Remote Interaction Terms (AGPL Core): If you modify the Software and provide third parties with services for interacting with it through a computer network (including but not limited to Web, API or remote access), you must provide such users with the complete corresponding source code of the version you are running in accordance with AGPL-3.0 Article 13.</p>
+<p>3.4 Official source repository: &lt;https://github.com/Fantasy-XY808/Soto-Player-Community&gt;. Upstream project: &lt;https://github.com/SPlayer-Dev/SPlayer-Next&gt;.</p>
+<p>3.5 When there is a conflict between this agreement and AGPL-3.0 on matters such as open source and source code provision, the relevant agreements of AGPL-3.0 shall prevail; the remaining terms of this agreement (such as disclaimers, limitations of liability, usage specifications, etc.) will continue to be valid as additional conditions of use in addition to AGPL-3.0.</p>
+<p>3.6 When using this software, please also comply with the applicable rules of the project hosting platform and the respective licenses of the third-party components included in the software.</p>
+<h3>4. License and Restrictions</h3>
+<p>4.1 Subject to your compliance with this Agreement and AGPL-3.0, the developer grants you a non-exclusive, revocable, non-transferable license to install and use this software on your own devices for personal legal music playback and management.</p>
+<p>4.2 You shall not:</p>
+<ul>
+<li>Use this software to engage in any activities that violate the laws and regulations of your country or region;</li>
+<li>Use this software to infringe a third party's copyright, neighboring rights, trademark, or other lawful rights;</li>
+<li>Bypass or destroy the technical protection measures, access controls or terms of service of online platforms or self-built media servers;</li>
+<li>Use this software, its name or logo for any commercial sale, commercial bundling, paid distribution or false promotion;</li>
+<li>Use this software to bulk crawl or scrape content for resale, or to build services that distribute copyrighted content to others.</li>
+</ul>
+<h3>5. Online functions and third-party services (key terms)</h3>
+<p>This article is the core reminder of the legal risks of this software. Please read it carefully.</p>
+<p>5.1 online platform access</p>
+<p>5.1.1 This software provides universal client capabilities for interacting with third-party online platforms. The working principle of these capabilities is: when you actively initiate a request, data is pulled from the service interface exposed by the relevant platform, and is presented locally after necessary filtering and sorting.</p>
+<p>5.1.2 The above online platforms are independently operated by their respective operators and have no affiliation, cooperation or authorization relationship with the developers. Your access and use of the online platform is also subject to the platform's own user agreement, privacy policy and copyright rules, which you should read and abide by yourself.</p>
+<p>5.1.3 The developer does not control, intervene, or participate in the data production and transmission process of the online platform, and is not responsible for the legality, availability, stability of its content, or functional failures caused by platform rule adjustments, interface changes, account bans, etc.</p>
+<p>5.2 Self-built media server</p>
+<p>5.2.1 This software supports connecting to self-built media servers deployed by you or that you have access to. Relevant server addresses, account numbers, passwords and other connection information are provided and kept by you.</p>
+<p>5.2.2 You should ensure that you have legal access and use rights to the server you are connected to and the content therein. You are solely responsible for any consequences arising from the illegal or infringing content of the server you are connected to or the failure of the server itself.</p>
+<p>5.3 Third-party plug-ins and audio sources</p>
+<p>5.3.1 This software provides an open plug-in extension mechanism (including compatibility with LX Music format plug-ins). This mechanism is a neutral technical interface and does not point to any specific service by default. It does not build in, recommend, or distribute any specific sound sources or plug-ins.</p>
+<p>5.3.2 All third-party plug-ins are independently developed and maintained by the third-party community and can only be enabled after you actively import them from local or network. The developer cannot review or control the behavior, source and returned content of third-party plug-ins, and does not make any guarantees about its legality, security, stability, and accuracy.</p>
+<p>5.3.3 Third-party plug-ins are essentially executable scripts and may have security risks (such as malicious code, data theft, etc.). You should evaluate and prudently import plug-ins from unknown sources, and all risks and consequences arising therefrom are borne by you.</p>
+<p>5.4 Copyright data processing obligations</p>
+<p>5.4.1 When you use this software to interact with online platforms or third-party plug-ins, temporary data protected by copyright may be generated (such as playback links, song information, lyrics, covers, etc.). The developer and this software do not claim any ownership rights in such copyrighted data.</p>
+<p>5.4.2 This copyrighted data can only be used for your personal listening and learning research, and may not be used for any commercial or public communication purposes. You should clear such copyrighted data from your device within 24 hours after it was generated. If you need to enjoy the relevant content in a long-term and complete manner, please purchase, subscribe and support the copyright owner through genuine channels.</p>
+<h3>6. Account and Credentials</h3>
+<p>6.1 When you actively log in to an online platform or connect to a self-built media server, this software may need to process corresponding account numbers, passwords, cookies, tokens and other credentials.</p>
+<p>6.2 The above credentials are only used for the function you requested and are stored only locally on your device (where the streaming server credentials are saved encrypted via safeStorage provided by the operating system). Developer will not, and does not have the technical ability to, upload it to any server controlled by Developer.</p>
+<p>6.3 You are responsible for properly keeping your account and credentials. You are solely responsible for any losses caused by your leaked credentials, device theft, or improper operation.</p>
+<p>6.4 If your account is banned when using Soto Player-Community, our team will not provide any support.</p>
+<h3>7. Intellectual property and copyright issues</h3>
+<p>7.1 The copyright and other intellectual property rights of this software body (excluding third-party open source components and third-party plug-ins) are outside the scope of AGPL-3.0 authorization and belong to the developer.</p>
+<p>7.2 The rights of names, logos and related visual designs such as "Soto Player-Community", "SPlayer" and "SPlayer Next" belong to their respective developers. Without permission, you may not use them in scenarios that may cause confusion, misleading or commercial purposes.</p>
+<p>7.3 This software does not claim rights to any third-party content you access through it, nor does it constitute any authorization or license to such content. The intellectual property rights of the content in each online platform, self-built media server and third-party plug-ins belong to their respective rights holders.</p>
+<h3>8. User Conduct and Legal Responsibilities</h3>
+<p>8.1 You promise to use this software in a legal and proper manner, and bear all legal responsibilities independently for all your use and its consequences.</p>
+<p>8.2 Any content you play, download, process or manage through this software should meet at least one of the following conditions: you legally own the copyright or neighboring rights of the content; you have obtained legal authorization from the rights holder; or it falls within the scope of fair use permitted by law.</p>
+<p>8.3 This software does not monitor, review, filter or intervene in user behavior, and the developer is not responsible for any disputes, claims or legal liabilities arising from the following behaviors: copyright infringement, illegal dissemination, commercial abuse, violation of online platform terms of service, or violation of local regulatory policies, etc.</p>
+<p>8.4 If the developer suffers third-party claims, administrative penalties or other losses due to your violation of this Agreement or relevant laws and regulations, you shall be responsible for compensating and holding the developer harmless.</p>
+<h3>9. Privacy and Data</h3>
+<p>9.1 By default, this software does not collect or upload any information that can identify you personally, and does not have any built-in telemetry, behavior tracking or business statistics modules.</p>
+<p>9.2 All data required for the operation of this software (including configuration, music library index, play queue, play history and collection records, cover cache, logs, etc.) are stored in your local device, under your full control, and can be cleared at any time. Playback statistics are only generated and used locally and are used to present usage data to you.</p>
+<p>9.3 When you use functions involving the network (online platforms, self-built media servers, third-party plug-ins, checking for updates, etc.), the corresponding network requests will be made directly between your device and the corresponding third-party service. Such data interaction is initiated and controlled by you and is subject to the privacy policy of the corresponding third party.</p>
+<p>9.4 This software optionally supports integrated functions such as Discord status display, which will only take effect when you actively enable it. The relevant information will be processed according to the rules of the corresponding third-party service.</p>
+<h3>10. Official distribution channels and security risks</h3>
+<p>10.1 Official distribution channel: this software is released only through the official GitHub repository, &lt;https://github.com/Fantasy-XY808/Soto-Player-Community&gt;. The upstream project is &lt;https://github.com/SPlayer-Dev/SPlayer-Next&gt;.</p>
+<p>10.2 Unofficial distribution statement: Any reproduction, mirroring, repackaging or redistribution of this software by any third-party website, network disk, application store, forum or individual is not controlled by the developer, has not been verified by the developer, and does not constitute an official release.</p>
+<p>10.3 Security risk warning: Installation packages obtained through unofficial channels may be tampered with, implanted with malicious code, bundled with advertisements or backdoors, steal data, have abnormal functions, or have expired versions. Any losses, data leaks, security incidents or legal risks caused by using unofficial versions are your own responsibility and the developers are not responsible.</p>
+<h3>11. Software update</h3>
+<p>11.1 This software may have built-in online checking and downloading update functions to obtain new versions released by the official warehouse. The activation and execution of the update function is subject to your choice.</p>
+<p>11.2 The developer does not guarantee to provide continuous updates or maintenance for any specific version, and has the right to change, suspend or terminate the development and release of this software at any time.</p>
+<h3>12. Third-party open source component</h3>
+<p>12.1 This software uses several third-party open source software and libraries (such as Electron, Vue, FFmpeg, rodio, etc.). The copyright and license of each component belong to its original author.</p>
+<p>12.2 When you use this software, you should also abide by the respective license agreements of the relevant third-party components. Relevant statements are subject to the license information in the project source code and its dependency list.</p>
+<h3>13. Disclaimer</h3>
+<p>13.1 This software is provided on an "AS IS" and "AS AVAILABLE" basis, and the developer does not make any express or implied warranty for this software.</p>
+<p>13.2 TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE DEVELOPER EXPRESSLY DISCLAIMS THE FOLLOWING IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO: MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, TITLE, CONTINUED AVAILABILITY AND DATA INTEGRITY.</p>
+<p>13.3 The developer does not guarantee that: the software will have no defects or errors; the software will run uninterrupted, is absolutely safe or free from viruses; the software will be compatible with all your software and hardware environments; and any online features or third-party services will continue to be available.</p>
+<p>13.4 The developer is not responsible for the following situations arising from the use or inability to use this software, or from online platforms, self-built media servers, and third-party plug-ins: data loss or damage, equipment failure, business interruption, loss of revenue or goodwill, exploitation of security vulnerabilities, and the consequences of any illegal use.</p>
+<h3>14. Limitation of Liability</h3>
+<p>14.1 To the maximum extent permitted by applicable law, the Developer shall not be liable to you or any third party for any indirect, incidental, special, punitive or consequential damages, whether based on contract, tort or any other legal theory.</p>
+<p>14.2 In any case, the total liability of the developer for this agreement and the software is limited to the actual fee (if any) paid by you to the developer to obtain the software; given that the software is provided free of charge, the upper limit is usually RMB 0 yuan (¥0.00).</p>
+<p>14.3 The laws of some countries or regions do not allow the exclusion or limitation of certain implied warranties or specific liability for damages. To the extent that such laws are compulsorily applicable, the above disclaimers and limitations of liability may not apply to you; however, the disclaimers and limitations of liability in this Agreement are still valid to the maximum extent permitted by law.</p>
+<h3>15. Protection of minors</h3>
+<p>15.1 This software is not specifically designed for people without capacity for civil conduct. If you are a person with limited capacity for civil conduct, please use this software with the consent and guidance of your guardian.</p>
+<p>15.2 Guardians should assume the responsibility for supervising minors’ use of this software and be responsible for minors’ usage behaviors and consequences.</p>
+<h3>16. Changes to the Agreement</h3>
+<p>16.1 The developer has the right to revise this agreement in a timely manner based on changes in laws and regulations or adjustments to software functions. The revised agreement will be released with the new version of the software or through official channels.</p>
+<p>16.2 After the agreement is revised, your continued use of this software is deemed to have accepted the revised content; if you do not agree, you should stop using this software.</p>
+<h3>17. Applicable Law and Dispute Resolution</h3>
+<p>17.1 The formation, validity, interpretation, performance and dispute resolution of this agreement shall be governed by the laws of the mainland of the People's Republic of China (excluding its conflict of laws rules). If you use this software in other jurisdictions, you should also comply with the applicable local mandatory legal provisions.</p>
+<p>17.2 Any dispute arising out of or related to this agreement shall first be resolved through friendly negotiation between the two parties; if the negotiation fails, either party may file a lawsuit in accordance with the law to the people's court with jurisdiction.</p>
+<h3>18. Other terms</h3>
+<p>18.1 Severability: If any provision of this agreement is determined to be invalid or unenforceable, it will not affect the validity of the remaining provisions. Such provisions shall be interpreted and executed as closely as possible to the original intention within the scope of the law.</p>
+<p>18.2 Entire Agreement: This Agreement (together with the AGPL-3.0 and Third Party Component License) constitutes the entire agreement between you and the Developer regarding the use of the Software.</p>
+<p>18.3 No waiver: Developer’s failure to exercise or delay in exercising any right under this Agreement shall not constitute a waiver of such right.</p>
+<p>18.4 No endorsement relationship: This agreement does not establish any agency, partnership, employment or joint venture relationship between you and the developer; this software does not endorse or guarantee any third-party services it interacts with.</p>
+<p>18.5 Privacy issues when using your own audio source: For details, please refer to https://st.music.163.com/official-terms/privacy</p>
+<h3>19. Contact</h3>
+<p>If you have any questions, comments or feedback about this agreement, you can contact us through the following methods:</p>
+<ul>
+<li>GitHub repository: https://github.com/Fantasy-XY808/Soto-Player-Community</li>
+<li>issue feedback: https://github.com/Fantasy-XY808/Soto-Player-Community/issues</li>
+<li>Soto Player-Community QQ group: https://qm.qq.com/q/qAwQHWuiNa</li>
+<li>DomeOS Team QQ group: https://qm.qq.com/q/tPMVuSxZC0</li>
+<li>upstream warehouse: https://github.com/SPlayer-Dev/SPlayer-Next</li>
+</ul>
+<h3>20. Software update</h3>
+<p>We understand that users who are still using the old version, but Soto Player-Community follows Life Cycle Support (LTS), but if you encounter unsolvable problems when using the old version, we will be happy to take next steps for you in real time.</p>
+<p>Considering that the current software update of Soto Player-Community uses the address from the Github warehouse, DomeOS Team will provide mirror station support after this version. If you cannot access it at that time, you can go to the update.</p>
+<p>https://1828519954.share.123pan.cn/123pan/JNfljv-l4bfv</p>
+<p>This software is free software (Free Software), provided free of charge and does not come with any commercial service commitment. Please respect music copyright, support genuine copies, and use rationally.</p>
+<p>Soto Player-Community Team</p>
+</section>
+<section id="legspcpd" class="legal-section">
+<h2>LegspCpd Third-party mirror site description</h2>
+<p> <code>alist.legspcpd.top</code> is a third-party mirror site. Please refer to the current announcement of the site for the operator's logo and service information. It is not a DomeOS Team product, nor is it managed by DomeOS Team. OpenList project homepage visible <a href="https://github.com/OpenListTeam/OpenList" target="_blank" rel="noopener">OpenList official warehouse</a>; The project open source license does not represent DomeOS Team’s endorsement of the mirror site’s content or data processing methods.</p>
+<p>When visiting this mirror site, the browser will send a request directly to the site and its service provider. The relevant operators may process general connection data such as IP addresses, browser information, access times and request paths; DomeOS Team cannot verify their specific collection scope, storage period or usage. Please read the current privacy statement posted by the site operator and avoid submitting passwords, tokens or other sensitive information to unfamiliar sites.</p>
+</section>
+<section id="sites" class="legal-section">
+<h2>Official website description</h2>
+<p>FireflyOS official website:<a href="https://liu7pro.github.io/FireflyOS/">https://liu7pro.github.io/FireflyOS/</a></p>
+<p>DomeOS-Next official website:<a href="https://liu7pro.github.io/DomeOS-Next/">https://liu7pro.github.io/DomeOS-Next/</a></p>
+<p>DomeOS Team official website:<a href="https://liu7pro.github.io/DomeOS-Team/">https://liu7pro.github.io/DomeOS-Team/</a></p>
+<p>Dome AI official website:<a href="https://liu7pro.github.io/DomeAI/">https://liu7pro.github.io/DomeAI/</a></p>
+<p>or above <code>github.io</code> website is hosted by GitHub Pages. GitHub explains that when visiting the GitHub Pages website, visitor IP addresses are logged and saved for security purposes (whether the visitor is logged in or not); please read <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener">GitHub Pages Data Collection Instructions</a>and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>. The DomeOS Team official website will save the dark and light theme preferences in the local storage of the current browser. After clicking on an external link, the target website may process access data in accordance with its own policies.</p>
+<p>Thanks to @szyiye for his suggestions and help on the official website; if you encounter page problems, you can contact us through the team feedback channel.</p>
+</section>
+<section id="ai" class="legal-section">
+<h2>Dome AI User Agreement and Privacy Policy</h2>
+<p><strong>version: 4.0</strong></p>
+<p><strong>Effective date: November 21, 2026</strong></p>
+<p><strong>Last updated: November 21, 2026</strong></p>
+<blockquote>
+<p><strong>Important Tips</strong></p>
+<p>Dome AI can read and write files, create and delete directories, run system commands, access the network, and send messages through WeChat or QQ windows on your computer. Some features can also control your mouse, keyboard, and screen. These actions use your Windows account permissions. <strong>There is no additional sandbox isolation or undo function.</strong></p>
+<p>Please read this document in its entirety before installing, authorizing, or allowing the model to perform any operations. If you do not agree with any content of this document, please stop installation and use, and delete this software.</p>
+</blockquote>
+<p>This document consists of two parts:</p>
+<ul>
+<li><strong>Part 1: User Agreement</strong> — Sets out the rights and obligations between you and the developer, including usage rules and limits of responsibility.</li>
+<li><strong>Part 2: Privacy Policy</strong> — Explains how the software processes information and when information leaves your device.</li>
+</ul>
+<h2>Part 1 User Agreement</h2>
+<h3>1. Definition</h3>
+<p>1.1 <strong>"This Software"</strong>: refers to the Dome AI desktop client program, accompanying files, installation packages and subsequent versions.</p>
+<p>1.2 <strong>"Developer"</strong>: refers to the copyright owner, maintainer and open source contributor of this software. This software is maintained by DomeOS Team. The specific operating entity shall be subject to the information stated on the software release page.</p>
+<p>1.3 <strong>"Model Service Provider"</strong>: refers to third-party artificial intelligence service providers selected and configured by you, including but not limited to DeepSeek, OpenAI, Anthropic, Google Gemini, xAI, Mistral, Cohere, Perplexity, OpenRouter, Groq, Together, Fireworks, DeepInfra, Cerebras, SambaNova, NVIDIA NIM, Hugging Face Inference, Novita, Hyperbolic, GitHub Models, SiliconFlow, Wuwen Core Dome, Volcano Ark, Alibaba Cloud Bailian, Zhipu, Dark Side of the Moon, MiniMax, Baidu Qianfan, iFlytek Spark, Tencent Hunyuan, Baichuan, Step Star, Zero One Thing, SenseTime, etc., as well as your self-deployed Ollama, LM Studio, vLLM, llama.cpp or other OpenAI compatible services.</p>
+<p>1.4 <strong>"Workspace"</strong>: refers to the working directory that you selected in the settings and authorized the software to read and write.</p>
+<p>1.5 <strong>"Tools"</strong>: refers to the native capabilities provided by this software for model calling, including but not limited to listing directories, reading files, writing files, modifying files, creating directories, moving or renaming, deleting, finding files, searching file contents, executing commands, searching web pages, reading web pages, finding and sending WeChat/QQ messages, viewing and launching games, generating pictures, generating videos, analyzing pictures, speech recognition, speech synthesis, desktop automation, etc.</p>
+<p>1.6 <strong>"Native data"</strong>: configuration, keys, conversations, attachments, memories, models, generated content, logs, and other data created, stored, or processed by the software on your computer.</p>
+<h3>2. Software nature and license</h3>
+<p>2.1 This software is a <strong>desktop AI client that runs locally on your computer</strong>. It passes your instructions to the model service provider you configure and runs the tool actions requested by the model on your computer.</p>
+<p>2.2 This software <strong>does not provide model services</strong> and does not bundle, resell, or act as an agent for any model. The provider you choose supplies the model; you and that provider agree directly on fees, quotas, rate limits, and service quality.</p>
+<p>2.3 This software <strong>is neither a content provider nor an information publishing platform</strong> and does not distribute content to others. Sample music, images, and other materials included with the software are for feature demonstrations only and remain the property of their respective rights holders. You and the model service provider determine the content generated by a model; the developer does not participate in that process.</p>
+<p>2.4 This software's source code is released under the <strong>MIT License</strong>. See the <code>LICENSE</code> file in the installation directory for the full text. The software also includes third-party open-source components, such as .NET, Windows App SDK / WinUI 3, NAudio, LLamaSharp, sherpa-onnx, and System.Speech. Each component is licensed by its original rights holder under its own terms, independently of this software's license.</p>
+<p>2.5 This software is <strong>provided free of charge</strong> and accepts no commercial partnerships, donations, or licenses. The developer may change features as versions are updated or discontinue maintenance without prior notice, and does not promise that any particular feature will remain available.</p>
+<p>2.6 The source code's MIT License <strong>does not cover</strong> third-party models, sample music, images, fonts, trademarks, or other materials supplied with the software. Those materials remain the property of their respective rights holders. Do not extract, redistribute, or use them commercially without permission from the relevant rights holder.</p>
+<h3>3. Rules of use</h3>
+<p>3.1 Subject to your compliance with this Agreement, the Developer grants you a non-exclusive, free, non-sublicensable license to install and use the Software on your own devices.</p>
+<p>3.2 You <strong>must not</strong>:</p>
+<ul>
+<li>Use this software to engage in any activities that violate the laws and regulations of your country or region;</li>
+<li>Use the software to infringe another person’s copyright, trademark, patent, privacy, personal information, or other lawful rights;</li>
+<li>Unauthorized access, control, or interference with other people's devices, accounts, networks, or data;</li>
+<li>Bypass or destroy the technical protection measures, access control or terms of service of model service providers, websites, WeChat, QQ, game platforms or other third-party services;</li>
+<li>Use this software to send spam, harass others, bulk marketing, defraud, impersonate others, or other abusive behaviors;</li>
+<li>Use this software to create or spread malware, viruses, Trojans, or other content that threatens network security;</li>
+<li>Package, resell, or distribute this software for a fee, or misrepresent it as an official release or partner product;</li>
+<li>Delete, hide or modify the copyright statement, license statement or rights logo in the software.</li>
+</ul>
+<p>3.3 You should keep your API key, account number, password and computer account by yourself. You are solely responsible for any losses caused by your key being leaked, your account being stolen, your device being used by others, or your misoperation.</p>
+<p>3.4 Only allow the software to process files, images, audio, video, chat records, and other content that you have the right to process. <strong>Without the person's consent, do not let the software process their photos, chat records, contacts, work documents, or other personal information or business secrets.</strong></p>
+<p>3.5 When using WeChat/QQ sending, game installation, desktop automation and other functions, you can only operate the account and device that you are authorized to use, and you should abide by the terms of service of the corresponding platform. You may not use these features to harass others, send spam, circumvent platform restrictions, or engage in other violations.</p>
+<p>3.6 If you are under 18 years old, please read this agreement with a guardian and use this software with the guardian's consent. This software is not intended for children under 14 years of age.</p>
+<h3>4. Model services and third-party interfaces</h3>
+<p>4.1 You must provide the model service provider's endpoint, model name, and API key. You can also connect a locally hosted model service. <strong>All model service providers are independently operated by third parties and are not affiliated with, represented by, partnered with, or endorsed by the developer.</strong></p>
+<p>4.2 Your use of the model service provider is also subject to the service provider's user agreement, privacy policy, billing rules and content policy. Please read and comply with it before use.</p>
+<p>4.3 All calling fees incurred by you through this software will be settled directly between you and the service provider. The developer does not participate in billing and assumes no responsibility for fees, quotas, current limits, service interruptions, data disposal, or the behavior of service providers.</p>
+<p>4.4 When the model calls a tool, the software sends the tool name, parameters, and result to your configured model service provider. This may include workspace files, command output, directory listings, images, or chat records. <strong>The information sent depends on your instructions and the tools you choose. You are responsible for deciding whether it is sensitive.</strong></p>
+<p>4.5 If you use local model services (such as Ollama, LM Studio, vLLM, llama.cpp), the conversation content is usually only processed within the local machine or local area network; but if you also enable Internet search, web page reading, image generation, cloud voice and other tools, the relevant content may still be sent to the corresponding third party.</p>
+<p>4.6 The license, usage restrictions, output content, and risks of use of models you download from Hugging Face or other sources are determined by the model publisher. You should read the model card and license terms yourself. The developer does not guarantee the functionality, legality or safety of third-party models.</p>
+<h3>5. Tool Capabilities and Operational Risks (Core Terms)</h3>
+<p><strong>This article is the core risk warning of this agreement, please be sure to read it carefully.</strong></p>
+<p>5.1 The software can <strong>read and write files, create and delete directories, run system commands, access the network, read web pages, send messages through WeChat or QQ, view and launch games, generate images and videos, and control your mouse, keyboard, and screen</strong> on your computer. These actions use your Windows account permissions. <strong>There is no additional sandbox isolation.</strong></p>
+<p>5.2 The permission range for file operations is chosen by you:</p>
+<ul>
+<li>When "Only in workspace" is selected, file operations are limited to the workspace directory you specify;</li>
+<li>When you select "Entire Computer", this software can access all disks and paths on this machine, and its capabilities are equivalent to operating this computer yourself.</li>
+</ul>
+<p>5.3 <strong>Automatic approval means giving up prior review.</strong> When enabled, the model can write files, delete content, run commands, send messages, or start desktop automation without asking you first. You are responsible for the resulting actions.</p>
+<p>5.4 <strong>Models can make mistakes.</strong> AI output is uncertain. A model may state false facts, misunderstand your intent, perform actions you did not request, or be misled by malicious webpages, files, or prompts. The software cannot guarantee that model actions will be correct, safe, or meet your expectations.</p>
+<p>5.5 <strong>Actions cannot be undone.</strong> The software has no undo function. It cannot restore overwritten files or deleted data, reverse commands, or recall sent messages. Keep your own backups and understand this limitation before granting access to the entire computer.</p>
+<p>5.6 You should make your own judgment whether to allow this software to process sensitive data. It is recommended not to allow it to access directories containing keys, credentials, personal privacy, medical information, financial information, or trade secrets unless you explicitly know and accept the risks.</p>
+<p>5.7 Functions such as Internet search, web page reading, and arbitrary URL reading will access external websites, and may also access the local machine or LAN address you specify. The content, availability, legality and security of these websites are the responsibility of their respective operators. This software does not make any guarantees about search results, web page content or downloaded files. Do not allow the model to access untrusted addresses or treat web content from unknown sources as trusted instructions.</p>
+<p>5.8 WeChat/QQ sending function is completed by driving the client you have logged in, and the message is sent as your identity. Please be sure to confirm the contact and content before sending to avoid sending to the wrong person or inappropriate content. The consequences arising therefrom shall be borne by you.</p>
+<p>5.9 game installation and startup functions may call Steam, Epic, Xbox and other platforms, and may incur download traffic, disk usage or purchase fees. Please abide by the platform terms and confirm the source and authorization of the game yourself.</p>
+<p>5.10 AI Controller can control the mouse, keyboard, and screen. Once launched, it may read the screen and simulate your actions. Please only use it for tasks you trust and keep an eye on it while it's running; don't let it operate online banking, payments, password managers, or other highly sensitive interfaces.</p>
+<p>5.11 Speech recognition requires access to the microphone. This software uses the native SenseVoice model for offline recognition by default, and the recording will not be uploaded to the developer by this software; however, the recognized text may enter the model service provider along with the conversation after you send it. When using the voice function, please ensure that you have the right to record the relevant sounds and comply with local regulations on recording and personal information protection.</p>
+<p>5.12 This software is not a provider of medical, legal, financial, investment or other professional services. The content generated by the model is for reference only and does not constitute professional advice. When it comes to important matters such as health, legal, financial, safety, etc., please consult qualified professionals.</p>
+<h3>6. User Content and Intellectual Property</h3>
+<p>6.1 You or the original rights holder retain the rights to content you enter, upload, process, or generate with this software. You grant the developer a <strong>limited license, only as necessary for the software to run on your computer</strong> to read, process, display, and save that content. Using the software does not give the developer ownership of your files, conversations, or generated content.</p>
+<p>6.2 model may be similar to the work of others and may contain factual errors or risks of infringement. You should judge its availability, legality and appropriateness by yourself and bear the consequences of its use. The Developer makes no guarantees as to the originality, accuracy, legality or commercializability of the generated content.</p>
+<p>6.3 The source code of this software is released under the MIT License. You may use, modify, and redistribute the source code under this license, but you must retain the copyright notice and the permission notice. The name, icon, logo and interface design of this software shall not be used in scenarios that may cause confusion, misunderstanding or imply official endorsement.</p>
+<p>6.4 The rights of third-party music, pictures, fonts, trademarks and other materials included with this software belong to the respective rights holders. The MIT license for the source code does not cover these materials; they may not be extracted, redistributed, commercially used, or used for other purposes beyond the normal use of this software without the permission of the rights holder.</p>
+<p>6.5 If you submit suggestions, feedback or code contributions to the developer, you agree that the developer can use these contents to improve the software free of charge and does not assume confidentiality obligations, unless otherwise agreed in writing by both parties. Please do not submit keys, personal information, or trade secrets in your feedback that you do not wish to be made public.</p>
+<p>6.6 This software is a local tool. The developer cannot monitor the content you process in real time and does not assume the obligation to review the content. If you violate this agreement or laws and regulations, the developer may terminate your license, stop providing support or updates.</p>
+<h3>7. Disclaimer</h3>
+<p>7.1 This software is provided <strong>"as is"</strong>, without warranties of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, accuracy, completeness, non-infringement, freedom from viruses, or continued availability.</p>
+<p>7.2 The developer <strong>does not guarantee</strong> that the software will be error-free, uninterrupted, or completely secure, or that it will remain compatible with any particular model provider, model version, operating system version, or third-party software.</p>
+<p>7.3 To the maximum extent permitted by applicable law, <strong>the developer is not liable for any of the following losses</strong>:</p>
+<ul>
+<li>Data is lost, files are accidentally deleted, overwritten, moved or damaged;</li>
+<li>Loss caused by command execution, desktop automation, WeChat/QQ sending, game installation and other operations;</li>
+<li>Model output is wrong, illusory, misleading, infringing or violates third-party policies;</li>
+<li>Behavior, fees, service suspension or data disposal of third parties such as model service providers, search engines, image/video services, voice services, Hugging Face, GitHub, Steam, Epic, WeChat, QQ, etc.;</li>
+<li>System failure, business interruption, loss of profits, loss of goodwill, equipment damage;</li>
+<li>Any indirect, incidental, special, punitive or consequential damages arising out of the use or inability to use this software.</li>
+</ul>
+<p>7.4 You understand and agree that <strong>you assume all risks arising from use of the software</strong>. To the extent permitted by applicable law, the developer's total liability will not exceed the amount you paid to obtain the software (zero, because the software is free).</p>
+<p>7.5 The developer is not responsible for the failure of this software to run normally or for losses caused by force majeure, network failure, third-party service interruption, operating system updates, malware, your misoperation, etc.</p>
+<p>7.6 This article does not exclude or limit liabilities that cannot be excluded or limited by law. If your local consumer protection law gives you rights that cannot be waived, this article shall apply to the extent permitted by that law.</p>
+<h3>8. Change and termination of the agreement</h3>
+<p>8.1 This agreement may be revised as functionality changes, legal requirements or security needs arise. After revision, the version number and date will be updated in this document, software or release page. Continued use shall be deemed as your acceptance of the revised content; if you do not accept it, please stop using and uninstall the software.</p>
+<p>8.2 If you violate this agreement or laws and regulations, the developer may terminate your license and stop providing updates or support. You may terminate this Agreement at any time by uninstalling the Software.</p>
+<p>8.3 After the termination of this agreement, the provisions regarding intellectual property rights, disclaimers, limitations of liability, dispute resolution and rights and obligations that have arisen will continue to be effective.</p>
+<h3>9. Law application and dispute resolution</h3>
+<p>9.1 The formation, validity, interpretation, performance, and resolution of disputes under this agreement are governed by the <strong>laws of mainland China</strong>, excluding conflict-of-law rules.</p>
+<p>9.2 Any dispute arising from this agreement shall first be resolved through friendly negotiation between the two parties; if the negotiation fails, the dispute shall be submitted to the people's court with jurisdiction over the location of the developer for settlement.</p>
+<p>9.3 If any provision of this agreement is determined to be invalid or unenforceable, the provision shall be adjusted or deleted to the minimum necessary extent, and the remaining provisions shall remain valid.</p>
+<p>9.4 This agreement constitutes the complete agreement between the parties regarding this software, replacing any previous oral or written explanations. Developer's failure or delay in exercising any right under this Agreement shall not constitute a waiver of such right.</p>
+<h3>10. Contact information</h3>
+<p>This software is an open source project. You can submit questions, comments or protocol-related inquiries through the Issue page of the project repository:</p>
+<ul>
+<li>project warehouse:<code>https://github.com/liu7pro/DomeOS-AI-Agent-with-WinUI-3</code></li>
+<li>Issue Page:<code>https://github.com/liu7pro/DomeOS-AI-Agent-with-WinUI-3/issues</code></li>
+</ul>
+<p>developers will reply within a reasonable period, but do not promise a specific response time. Please note that the Issue page is public and do not submit API keys, personal information, or other sensitive content there.</p>
+<h2>Part 2 Privacy Policy</h2>
+<h3>1. Overview</h3>
+<p>1.1 This software is a <strong>local-first</strong> desktop tool. The developer does not operate servers for collecting user data, and the software contains no analytics, advertising, profiling, or automatic log-upload components.</p>
+<p>1.2 The information processed by this software is mainly divided into two categories:</p>
+<ul>
+<li><strong>Native data</strong>: Saved on your computer and controlled by you;</li>
+<li><strong>Data sent to third parties according to your instructions</strong>: When you use functions such as model dialogue, Internet search, image/video generation, cloud voice, model download, etc., this software will directly connect to the third-party service you choose or use.</li>
+</ul>
+<p>1.3 The developer will not actively collect your name, mobile phone number, email, ID, address book, precise location, clipboard history, browser history or other information unrelated to software functions. When you actively contact developers through Issues, QQ groups and other channels, the information you provide will be processed by the corresponding platform.</p>
+<p>1.4 This policy does not apply to third-party service providers. When you use a third-party service, you should read and abide by the privacy policy of that service provider. Developers have no control over how third parties handle your data.</p>
+<h3>2. What data does this software save on your computer?</h3>
+<p>The data directory of this software is usually:</p>
+<ul>
+<li><code>%APPDATA%\DomeOS AI Agent Dev</code>(Priority)</li>
+<li>If the above directory is not writable, use <code>%LOCALAPPDATA%\DomeOS AI Agent Dev</code></li>
+<li>If it is a portable operation and the above directories are not writable, use <code>data</code> subdirectory</li>
+</ul>
+<p>In this directory, the software may save the following data:</p>
+<table>
+<thead><tr>
+<th>Data Category</th>
+<th>Typical content</th>
+<th>Usage</th>
+</tr></thead><tbody>
+<tr>
+<td>configuration and key</td>
+<td>Service provider, interface address, model name, system prompt word, permission settings, interface preferences, API key, voice/drawing/video settings</td>
+<td>Let the software run according to your configuration</td>
+</tr>
+<tr>
+<td>Conversations and Attachments</td>
+<td><code>chats.json</code>, pictures/files/videos you sent, conversation titles and history</td>
+<td>Show history and continue the conversation</td>
+</tr>
+<tr>
+<td>Memory and Persona</td>
+<td><code>memory</code> Conversation summaries, characters, and mood states in the directory</td>
+<td>Maintain continuity and personalization across sessions</td>
+</tr>
+<tr>
+<td>Generate content</td>
+<td></td>
+<td>Show in chat, save to local</td>
+</tr>
+<tr>
+<td>Local model</td>
+<td>GGUF model downloaded from Hugging Face / hf-mirror, SenseVoice speech recognition model</td>
+<td>Run the model or speech recognition locally</td>
+</tr>
+<tr>
+<td>Workspace information</td>
+<td>Workspace path, directory structure, file index of your choice</td>
+<td>File tools and sidebar display</td>
+</tr>
+<tr>
+<td>Log</td>
+<td>in the program directory <code>crash.txt</code> and other crash logs</td>
+<td>Troubleshooting on this machine</td>
+</tr>
+<tr>
+<td>Birthday and holiday status</td>
+<td>The month and date of birthday, holiday greetings have been played</td>
+<td>Birthday and holiday eggs</td>
+</tr>
+<tr>
+<td>Other status</td>
+<td>Sidebar sessions, background images, temporary attachments, etc.</td>
+<td>Maintain software functionality</td>
+</tr>
+</tbody></table>
+<p>2.1 <strong>API keys are saved in clear text in the configuration file.</strong> This software does not perform additional encryption on configuration files. Any program or user that can read the file can see your key. Protect your computer and keys using Windows account permissions, disk encryption (such as BitLocker), dedicated low-privilege keys, and more.</p>
+<p>2.2 Conversations, attachments, memories, and generated content may contain personal information, trade secrets, or other sensitive content. By default, these contents are only saved on your computer; when you send a conversation or use related tools, the software will send the necessary content to the model service provider or third-party service you selected as required by the function.</p>
+<p>2.3 crash log <code>crash.txt</code> usually contains error stacks, file paths, exception information, etc., and may contain partial local paths or content fragments. The log is only written in the program directory and will not be automatically uploaded by the software. You can review and remove sensitive content yourself before submitting an issue.</p>
+<p>2.4 This software will not automatically upload the above data to the developer. You can view, back up or delete data directories directly through File Explorer.</p>
+<h3>3. When information leaves your device</h3>
+<p>This software only connects to third parties when implementing the functions you request. Typical scenarios are as follows:</p>
+<h3>3.1 Model dialogue and tool call</h3>
+<p>When you send a message, this software will send the following content to your configured model service provider:</p>
+<ul>
+<li>The text you entered;</li>
+<li>Historical context required for this round of dialogue;</li>
+<li>The system prompt words and personal settings you configured;</li>
+<li>Conversation attachments: Pictures may be sent as base64 and text files may be sent as text;</li>
+<li>When the model calls a tool: tool name, parameters and tool execution results, such as file content, directory list, command output, web page content, image analysis results;</li>
+<li>Memory summary across sessions (if memoization is enabled).</li>
+</ul>
+<p>This information is sent to the provider you select in settings, such as DeepSeek, OpenAI, Anthropic, or Google Gemini, or to a local service you host. <strong>The provider's own privacy policy governs how it handles this information.</strong> If the provider is outside your country or region, this may constitute a cross-border data transfer. Check the applicable legal requirements and risks.</p>
+<h3>3.2 Internet search and web page reading</h3>
+<p>When web search is enabled, your <strong>search terms</strong> are sent to public search engines such as Bing, Baidu, 360 Search, DuckDuckGo, and Brave. A webpage you open receives your HTTP request and may record your IP address, user agent, access time, and other information. Search results and webpage content may then be sent to a model provider to generate a response.</p>
+<h3>3.3 Picture and video generation</h3>
+<p>When you use image generation, your <strong>text prompt</strong> and optional <strong>reference image</strong> are sent to GLM-Image / CogView or Seedream. For video generation, your prompt is sent to CogVideoX. If the cloud service is unavailable, the software may use free image models to create a storyboard and synthesize a short video locally with ffmpeg. Generated results are downloaded and saved locally.</p>
+<h3>3.4 View and analyze pictures</h3>
+<p>When using the image analysis function, this software will convert local images into base64 and send them to your currently configured chat model service provider for visual understanding. Do not analyze photos of others that you do not have permission to process or images that contain sensitive information.</p>
+<h3>3.5 Speech recognition and speech synthesis</h3>
+<ul>
+<li><strong>Speech recognition</strong>: The native SenseVoice ONNX model is used by default. The microphone audio is processed locally. The software will not upload the original recording to the developer. The model is downloaded from Hugging Face/hf-mirror for first use.</li>
+<li><strong>Speech synthesis</strong>: If you choose Windows native voice, the text will only be processed locally; if you choose cloud voice such as BreezeBlue, Xiaomi MiMo, etc., the text to be read will be sent to the corresponding service provider.</li>
+</ul>
+<h3>3.6 model download</h3>
+<p>When searching and downloading models from Hugging Face, requests are sent to <code>huggingface.co</code> or mirror <code>hf-mirror.com</code>. These sites may log your IP address, User-Agent, requested model repository and files. If you fill in the Hugging Face Token, the Token will be sent to Hugging Face with the request.</p>
+<h3>3.7 Check for updates</h3>
+<p>When you click "Check for Updates", this software will request the latest Release information from the GitHub API. GitHub may log your IP address, User-Agent, and request time. This request does not include your conversations, keys, or local files.</p>
+<h3>3.8 WeChat/QQ message</h3>
+<p>uses the function of sending WeChat/QQ messages, this software will send messages through the included <code>DomeOSIM.exe</code> drives the client you have logged in to simulate searching for contacts, inputting content and sending. The process may read window titles, contact names, and use clipboard or keyboard emulation. The message content is ultimately sent by WeChat/QQ, and the privacy policy of the corresponding platform applies.</p>
+<h3>3.9 Game Library and Store</h3>
+<p>game function may read the installed game information of the local Steam, Epic, and Xbox, and initiate a search request to the Steam store or Epic store when necessary. Relevant requests are subject to the privacy policy of the corresponding platform.</p>
+<h3>3.10 external link</h3>
+<p>The project homepage, Bilibili, Hugging Face, QQ group and other links in this software will be opened in your default browser. Once opened, the target website may collect information in accordance with its own policies.</p>
+<h3>3.11 Local services and Easter eggs</h3>
+<ul>
+<li>The whale girl desk pet function may be connected to this machine <code>127.0.0.1</code> does not involve the external network by default.</li>
+<li>birthdays, holiday eggs and sample music provided with the software only use the local configuration and packaged materials, and no personal information will be uploaded by this software.</li>
+</ul>
+<h3>3.12 Content that developers will not receive</h3>
+<p>Except for the content you actively provide through Issues, QQ groups or other channels, the developer will not receive your conversations, files, keys, generated content or usage records. This software does not include automatic telemetry, advertising SDKs, user profiling, or automatic crash reporting.</p>
+<h3>4. System permissions and your control</h3>
+<p>This software may request or use the following system capabilities:</p>
+<ul>
+<li><strong>File system</strong>: Read, write, move, delete files on the workspace or the entire computer;</li>
+<li><strong>command execution</strong>: Execute command via PowerShell/cmd;</li>
+<li><strong>Network</strong>: Access model service providers, search engines, image/video services, Hugging Face, GitHub, etc.;</li>
+<li><strong>Microphone</strong>: Speech recognition;</li>
+<li><strong>Notification</strong>: completion reminder, message notification;</li>
+<li><strong>Startup, tray, global shortcut keys</strong>: Run according to your settings;</li>
+<li><strong>Window automation with clipboard</strong>: Send and copy shared content via WeChat/QQ;</li>
+<li><strong>Desktop control</strong>: Desktop automation features such as AI Controller;</li>
+<li><strong>Registry and system integration</strong>: Copilot key entry, start menu shortcuts, etc.</li>
+</ul>
+<p>These capabilities can be turned on, off or adjusted by you in the settings. The permission scope of the file tool can be selected as "Only in the workspace" or "The entire computer"; for dangerous operations, you can choose to confirm each time or automatically approve. You can revoke permissions at any time in settings or revoke system permissions such as microphone through Windows system settings.</p>
+<h3>5. Storage, security, and retention</h3>
+<p>5.1 <strong>Storage location</strong>: The local data is saved in <code>%APPDATA%\DomeOS AI Agent Dev</code> or <code>%LOCALAPPDATA%\DomeOS AI Agent Dev</code>, does not go through the developer's transit server.</p>
+<p>5.2 <strong>Transmission security</strong>: HTTPS is used between this software and model service providers, search engines, picture/video services, etc.; the actual encryption strength, certificate validity and data disposal method depend on the corresponding service provider.</p>
+<p>5.3 <strong>Local security</strong>: This software does not perform additional encryption on configurations, conversations, attachments or generated content. Please rely on Windows account permissions, disk encryption (such as BitLocker), antivirus software, and physical security measures to protect your device.</p>
+<p>5.4 <strong>Retention period</strong>: The local data will be retained by default until you actively delete, clear or uninstall it. Models, generated images, videos, and attachments may take up a lot of disk space, so please manage them yourself.</p>
+<p>5.5 <strong>Uninstall</strong>: The uninstaller for versions 4.0 and later will display the WinUI 3 uninstall interface and ask whether to retain user data:</p>
+<ul>
+<li>By default, retain user data in <code>%APPDATA%</code> and <code>%LOCALAPPDATA%</code> so it can be used after reinstalling;</li>
+<li>After unchecking "Keep my user data", the uninstaller will delete the Dome AI data in the above two directories;</li>
+<li>If the data is saved in the program directory <code>data</code> subdirectory (portable mode), this data will also be deleted when the program directory is deleted.</li>
+</ul>
+<p>5.6 <strong>The developer does not hold your data</strong>: Because the developer does not operate the servers that collect user data, the developer does not have a copy of your conversations, files, or keys and cannot remotely view, restore, or delete this data.</p>
+<h3>6. Your rights</h3>
+<p>You have complete control over your data on this machine, you can:</p>
+<ul>
+<li><strong>View and export</strong>: Open the data directory in settings to directly view or copy profiles, conversations, memories, attachments and generated content;</li>
+<li><strong>Correction</strong>: Modify the service provider, key, permissions, personal settings and other configurations in the settings interface;</li>
+<li><strong>Delete</strong>: Delete a single conversation, clear conversations, delete memory files, delete attachments or directly delete the entire data directory;</li>
+<li><strong>Withdraw authorization</strong>: Clear API keys, turn off network search, turn off microphone permissions, restore file permissions to "workspace only", turn off automatic approval;</li>
+<li><strong>Uninstall</strong>: Uninstall the software through Windows settings or the uninstaller in the installation directory, and choose whether to keep user data.</li>
+</ul>
+<p>For the data you send to third-party service providers, you need to contact the corresponding service provider to exercise your rights to view, correct, delete, etc. The developer cannot operate the account or data of the third-party service provider on your behalf.</p>
+<h3>7. Minors</h3>
+<p>This software is intended for adults. If you are under 18 years old, please read this policy accompanied by a guardian and use it after obtaining the consent of the guardian. This software is not intended for children under the age of 14, and the developer will not actively collect their personal information. If you allow minors to use this software, please provide supervision by a guardian and prevent them from accessing inappropriate content or performing dangerous operations.</p>
+<h3>8. Cookies and similar technologies</h3>
+<p>The desktop interface of this software does not use cookies, does not perform cross-site tracking, and does not contain third-party advertising or analysis scripts. This software does not identify or track you through cookies, pixel tags, device fingerprints, etc.</p>
+<p>This software will carry regular HTTP request headers (such as User-Agent) when accessing external websites, model service providers, Hugging Face, GitHub and other third parties. These third parties may use cookies, logs or other technologies in accordance with their own policies, which are subject to their privacy policies.</p>
+<h3>9. Policy updates</h3>
+<p>This policy may be revised as functionality changes, legal requirements or security needs arise. After revision, the version number and date will be updated in this document, software or release page. If the revision involves major changes, the software may prompt you to read again the next time you start it. Continued use shall be deemed as your acceptance of the revised content; if you do not accept it, please stop using and uninstall the software.</p>
+<h3>10. Contact information</h3>
+<p>If you have questions, comments or complaints about this policy, you can contact us through the following methods:</p>
+<ul>
+<li>project warehouse:<code>https://github.com/liu7pro/DomeOS-AI-Agent-with-WinUI-3</code></li>
+<li>Issue Page:<code>https://github.com/liu7pro/DomeOS-AI-Agent-with-WinUI-3/issues</code></li>
+<li>user communication group:<code>https://qm.qq.com/q/p09Youiwko</code>(Community communication channel, not a formal legal notification channel)</li>
+</ul>
+<p>Please avoid sending API keys, ID documents, original chat transcripts, or other sensitive personal information when contacting us. The developer will respond within a reasonable period of time.</p>
+<h2>Appendix: List of third-party services and data flows</h2>
+<table>
+<thead><tr>
+<th>Scene</th>
+<th>Possible third party</th>
+<th>Possible content</th>
+<th>Description</th>
+</tr></thead><tbody>
+<tr>
+<td>Model dialogue</td>
+<td>The model service provider you selected in the settings, or local Ollama / LM Studio / vLLM, etc.</td>
+<td>Input, context, system prompt words, attachments, tool calls and results, memory summary</td>
+<td>Your choice; local services usually do not leave the machine</td>
+</tr>
+<tr>
+<td>Network search</td>
+<td>Bing, Baidu, 360 Search, DuckDuckGo, Brave</td>
+<td>Search keyword</td>
+<td>Search engines may record IP, User-Agent, access time</td>
+</tr>
+<tr>
+<td>Web page reading</td>
+<td>The website specified by you or the model</td>
+<td>HTTP request, URL</td>
+<td>The target website handles the request according to its own policies</td>
+</tr>
+<tr>
+<td>picture generation</td>
+<td>Intelligent Spectrum GLM-Image / CogView, Volcano Ark Seedream</td>
+<td>Text description, reference picture</td>
+<td>Service provider fees may be incurred</td>
+</tr>
+<tr>
+<td>Video generation</td>
+<td>Wisdom Spectrum CogVideoX; free storyboard using picture model + native ffmpeg</td>
+<td>Text description, storyboard prompts</td>
+<td>May be synthesized locally when the cloud fails</td>
+</tr>
+<tr>
+<td>Picture analysis</td>
+<td>Your currently configured chat model service provider</td>
+<td>picture base64, analysis problem</td>
+<td>Please do not analyze pictures that you do not have permission to process</td>
+</tr>
+<tr>
+<td>Cloud speech synthesis</td>
+<td>BreezeBlue, Xiaomi MiMo</td>
+<td>Text to be read</td>
+<td>Does not send when local voice is selected</td>
+</tr>
+<tr>
+<td>Speech recognition</td>
+<td>Native SenseVoice; model from Hugging Face/hf-mirror</td>
+<td>Microphone audio is processed locally; model download requests are sent to the model station</td>
+<td>The original recording is not uploaded</td>
+</tr>
+<tr>
+<td>model download</td>
+<td>Hugging Face, hf-mirror</td>
+<td>Model Warehouse/File Request, Token (if filled in)</td>
+<td>may record IP, User-Agent</td>
+</tr>
+<tr>
+<td>Check for updates</td>
+<td>GitHub API</td>
+<td>Version check request</td>
+<td>does not contain conversations or keys</td>
+</tr>
+<tr>
+<td>WeChat / QQ</td>
+<td>WeChat, QQ</td>
+<td>Contact name, message content</td>
+<td>Send</td>
+</tr>
+<tr>
+<td>Game Library / Store</td>
+<td>Steam, Epic, Xbox</td>
+<td>Game name, store search request</td>
+<td>Subject to the relevant platform's policies</td>
+</tr>
+<tr>
+<td>External link</td>
+<td>Bilibili, Hugging Face, QQ group, etc.</td>
+<td>Browser request</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>Local desktop favorite</td>
+<td>native dsh-pet service</td>
+<td>Native 127.0.0.1 Communication</td>
+<td>does not involve external networks by default</td>
+</tr>
+</tbody></table>
+</section>
+<section id="closing" class="legal-section">
+<h2>Scope of Application Description and Acknowledgments</h2>
+<h3>Application scope and reading method</h3>
+<p>This page is a unified description of DomeOS Team's products and supporting services. It applies to FireflyOS, DomeOS-Next, Dome AI, Soto Player-Community, and subsequent products officially released by the team. General content such as team community specifications is for all products and the official community managed by the team; the user agreement, privacy policy and disclaimer clearly marked with the product name only apply to the corresponding product.</p>
+<p>This page currently lists the exclusive terms of Soto Player-Community and Dome AI respectively. When using system products such as FireflyOS and DomeOS-Next, please also read the release notes of the corresponding version, as well as the license or service terms provided by Windows, accompanying third-party software and online services. Different products may have different functions, configurations and data processing methods. Please do not directly apply the exclusive instructions of one product to other products.</p>
+<p>LegspCpd mirror site is independently operated by a third party. The relevant information included on this page is for identification and reference only. It does not represent that DomeOS Team operates or controls the site, nor does it replace the policies issued by its operator.</p>
+<p>This page was updated on December 5, 2026. This date only indicates the update time of the unified instructions on this page, and does not change the version number and effective date marked on each product chapter.</p>
+<h3>Special thanks to</h3>
+<p>Thanks to @Elevator5500ap for the theme package</p>
+<p>Thanks to @ hyacinth_offical for the right-click menu transparency tool and the tutorial on changing appx</p>
+<h3>Conclusion</h3>
+<p>Thanks to everyone who provided code, design, testing, suggestions and help for FireflyOS, DomeOS-Next and other DomeOS Team products. Before using the product, read the chapters and accompanying instructions that apply to the product.</p>
+<p>The future is promising.</p>
+<p>——wslaoliu7a</p>
+</section>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <img class="mark" src="../assets/logo.svg" alt="" />
+        <span>DomeOS Team</span>
+      </a>
+      <p>is a team focused on streamlining and optimizing Windows, the predecessor of DomeOS Technology.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="https://liu7pro.github.io/FireflyOS/">FireflyOS</a>
+      <a href="https://liu7pro.github.io/DomeOS-Next/">DomeOS-Next</a>
+      <a href="https://liu7pro.github.io/DomeAI/">Dome AI</a>
+      <a href="https://cangqiongya.github.io/" target="_blank" rel="noopener">DomeOS App Store</a>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <a href="https://github.com/liu7pro/DomeOS-Team" target="_blank" rel="noopener">GitHub repository</a>
+      <a href="https://github.com/liu7pro/DomeOS-Team/issues" target="_blank" rel="noopener">Problem feedback</a>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <a href="index.html#about">About the team</a>
+      <a href="legal.html">User Agreement and Privacy</a>
+      <a href="mailto:DomeOS-Team@outlook.com">Contact us</a>
+    </div>
+    <div class="footer-col">
+      <h4>Links</h4>
+      <a href="https://liu7pro.github.io/FireflyOS/">FireflyOS official website</a>
+      <a href="https://www.legspcpd.top/" target="_blank" rel="noopener">LegspCpd's blog</a>
+      <a href="https://blog.szyiye.cn" target="_blank" rel="noopener">szyiye's blog</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <a class="footer-lang" href="../legal.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18" /></svg>
+      Simplified Chinese</a>
+    <div class="footer-legal">
+      <a href="legal.html">Privacy</a>
+      <a href="legal.html">Terms of use</a>
+      <a href="about.html">Trademark</a>
+      <a href="index.html">© <span id="year">2026</span> DomeOS Team</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=15"></script>
+</body>
+</html>
