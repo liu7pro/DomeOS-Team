@@ -60,6 +60,7 @@ img, svg { display: block; max-width: 100%; }
 h1, h2, h3, h4, p, ul, li, figure { margin: 0; padding: 0; }
 li { list-style: none; }
 button { font: inherit; color: inherit; background: none; border: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
 .container {
   width: min(var(--max), calc(100% - 48px));
@@ -981,6 +982,10 @@ html.text-motion-ready main .text-heading-motion.text-in .motion-char {
     top: calc(100% + 10px);
     left: 0;
     right: 0;
+    max-height: calc(100vh - 100px);
+    max-height: calc(100dvh - 100px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     flex-direction: column;
     align-items: stretch;
     gap: 2px;
@@ -990,7 +995,8 @@ html.text-motion-ready main .text-heading-motion.text-in .motion-char {
     border: 1px solid var(--border-strong);
     border-radius: 18px;
     box-shadow: 0 24px 56px -28px var(--shadow-strong);
-    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(24px) saturate(170%);
+    backdrop-filter: blur(24px) saturate(170%);
   }
   .nav-links.open a { padding: 11px 14px; font-size: 14px; border-radius: 12px; }
   .nav-links.open a:hover { background: rgba(var(--ink-rgb), 0.05); }

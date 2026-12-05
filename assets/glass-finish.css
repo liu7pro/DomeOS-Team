@@ -2,22 +2,22 @@
 :is(.showcase, .spec-row, .card, .version-card, .product-card, .member, .quote, .cta-panel, .legal-toc, .legal-section, .about-intro, .about-contact-block, .about-join, .link-grid a, .about-meta span, .hero-badge, .hero-chips span) {
   -webkit-backdrop-filter: blur(24px) saturate(168%);
   backdrop-filter: blur(24px) saturate(168%);
-  background-color: rgba(255, 255, 255, .045);
-  outline: 1px solid rgba(255, 255, 255, .16);
+  background-color: rgba(255, 255, 255, .06);
+  outline: 1px solid rgba(255, 255, 255, .20);
   outline-offset: -1px;
   transition: background-color .22s ease, outline-color .22s ease, box-shadow .22s ease;
 }
 :is(.showcase, .spec-row, .card, .version-card, .product-card, .member, .quote, .cta-panel, .legal-toc, .legal-section, .about-intro, .about-contact-block, .about-join, .link-grid a, .about-meta span, .hero-badge, .hero-chips span):hover {
-  background-color: rgba(255, 255, 255, .075);
-  outline-color: rgba(255, 255, 255, .30);
+  background-color: rgba(255, 255, 255, .11);
+  outline-color: rgba(255, 255, 255, .40);
 }
 html[data-color-mode="light"] :is(.showcase, .spec-row, .card, .version-card, .product-card, .member, .quote, .cta-panel, .legal-toc, .legal-section, .about-intro, .about-contact-block, .about-join, .link-grid a, .about-meta span, .hero-badge, .hero-chips span) {
-  background-color: rgba(255, 255, 255, .20);
-  outline-color: rgba(255, 255, 255, .76);
+  background-color: rgba(255, 255, 255, .23);
+  outline-color: rgba(255, 255, 255, .82);
 }
 html[data-color-mode="light"] :is(.showcase, .spec-row, .card, .version-card, .product-card, .member, .quote, .cta-panel, .legal-toc, .legal-section, .about-intro, .about-contact-block, .about-join, .link-grid a, .about-meta span, .hero-badge, .hero-chips span):hover {
-  background-color: rgba(255, 255, 255, .32);
-  outline-color: rgba(255, 255, 255, .96);
+  background-color: rgba(255, 255, 255, .35);
+  outline-color: rgba(255, 255, 255, .98);
 }
 
 /* 404 pages use the same glass material without changing their placement. */
