@@ -1,0 +1,350 @@
+/* ============================================================
+   DomeOS Team — 精修视觉层
+   排在所有样式表之后加载，只做覆盖与补强。
+   重点：Hero 层级压缩、背景水印降噪、卡片质感、整卡可点。
+   ============================================================ */
+
+:root {
+  --ink: 255, 255, 255;
+  --card-bg: rgba(var(--ink), 0.03);
+  --card-bg-hover: rgba(var(--ink), 0.055);
+  --hairline: rgba(var(--ink), 0.09);
+  --r-card: 18px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-color-mode="light"] {
+  --ink: 40, 24, 10;
+  --card-bg: rgba(255, 252, 246, 0.6);
+  --card-bg-hover: rgba(255, 253, 249, 0.9);
+  --hairline: rgba(60, 38, 16, 0.1);
+}
+
+/* ---------- 背景水印：降噪，不与标题争焦点 ---------- */
+.hero::after {
+  opacity: 0.075;
+  top: 18px;
+  letter-spacing: 0.02em;
+}
+
+html[data-color-mode="light"] .hero::after {
+  opacity: 0.06;
+}
+
+/* ---------- 印章：移入信息面板右上角，作为落款 ---------- */
+.hero-seal {
+  position: absolute;
+  top: -30px;
+  right: -18px;
+  width: 84px;
+  height: 84px;
+  opacity: 0.7;
+  transform: rotate(-9deg);
+  transition: transform 0.6s var(--ease-out), opacity 0.3s ease;
+}
+
+.hero-seal:hover {
+  transform: rotate(-3deg) scale(1.04);
+  opacity: 1;
+}
+
+.hero-seal b {
+  font-size: 11.5px;
+}
+
+.hero-seal em {
+  bottom: 19px;
+  font-size: 7.5px;
+}
+
+/* ---------- Hero：压缩层级 ---------- */
+.hero {
+  padding-top: clamp(72px, 9vw, 112px);
+}
+
+.hero-badge {
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(52px, 9.4vw, 116px);
+}
+
+.hero .lead {
+  max-width: 640px;
+  margin-top: 24px;
+  font-size: clamp(16px, 1.7vw, 19px);
+  line-height: 1.75;
+}
+
+.hero-actions {
+  margin-top: 32px;
+}
+
+/* hero-note 与 hero-chips 语义重复，隐藏前者 */
+.hero-note {
+  display: none;
+}
+
+.hero-chips {
+  margin-top: 28px;
+  gap: 0;
+}
+
+.hero-chips span {
+  position: relative;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+}
+
+.hero-chips span + span::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 1px;
+  height: 11px;
+  background: var(--border-strong);
+  transform: translateY(-50%);
+}
+
+/* ---------- 信息面板：更立体 ---------- */
+.showcase {
+  margin-top: 56px;
+  border-radius: var(--r-card);
+  border-color: var(--hairline);
+  background: var(--card-bg);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 44px 88px -52px var(--shadow-strong),
+    inset 0 1px 0 rgba(var(--ink), 0.08);
+}
+
+.showcase-head {
+  height: 44px;
+  padding: 0 18px;
+}
+
+.showcase-body {
+  padding: 12px 10px 10px;
+}
+
+.spec-row {
+  padding: 14px 18px;
+  border-radius: 11px;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.spec-row:hover {
+  background: rgba(var(--ink), 0.03);
+}
+
+.spec-row + .spec-row {
+  border-top-color: rgba(var(--ink), 0.05);
+}
+
+/* ---------- 卡片：统一质感与悬停光晕 ---------- */
+.card,
+.version-card,
+.product-card,
+.member,
+.thanks-card {
+  border-color: var(--hairline);
+  background: var(--card-bg);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+}
+
+.card {
+  padding: 30px 26px 28px;
+  border-radius: var(--r-card);
+  transition: border-color 0.3s ease, transform 0.4s var(--ease-out),
+    background-color 0.3s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  border-color: var(--accent-line);
+  background: var(--card-bg-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 28px 56px -40px var(--shadow-strong);
+}
+
+.card-index {
+  width: 34px;
+  height: 34px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  letter-spacing: 0.04em;
+}
+
+.card h3 {
+  font-size: 18px;
+  letter-spacing: -0.015em;
+}
+
+.card p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.78;
+}
+
+/* ---------- 产品卡：整卡可点 ---------- */
+.product-card {
+  position: relative;
+  cursor: pointer;
+}
+
+.product-card .product-top {
+  margin-bottom: 18px;
+}
+
+.product-card .product-top img {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  box-shadow: 0 10px 22px -14px var(--shadow-strong);
+}
+
+.product-card .product-top h3 {
+  font-size: 18.5px;
+}
+
+.product-card p {
+  flex: 1;
+}
+
+/* 把链接铺满整张卡片，点击区域更大 */
+.product-card .product-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 3;
+}
+
+.product-card .product-link {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hairline);
+  font-size: 13.5px;
+}
+
+.product-card:hover .product-link {
+  gap: 10px;
+}
+
+/* ---------- 成员卡 ---------- */
+.member {
+  padding: 20px 22px;
+  border-radius: 15px;
+  transition: border-color 0.3s ease, background-color 0.3s ease,
+    transform 0.35s var(--ease-out);
+}
+
+.member:hover {
+  transform: translateY(-2px);
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  transition: box-shadow 0.3s ease, transform 0.35s var(--ease-out);
+}
+
+.member:hover .avatar {
+  transform: scale(1.05);
+}
+
+.member b {
+  font-size: 15px;
+}
+
+.member > div > span {
+  margin-top: 2px;
+  font-size: 12.5px;
+}
+
+/* ---------- 区块标题 ---------- */
+.section {
+  padding-top: 112px;
+}
+
+.section-head {
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: clamp(32px, 4.4vw, 48px);
+}
+
+.section-sub {
+  margin-top: 16px;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 900px) {
+  .hero-seal {
+    display: none;
+  }
+
+  .hero::after {
+    opacity: 0.05;
+  }
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding-top: 84px;
+  }
+
+  .section-head {
+    margin-bottom: 34px;
+  }
+
+  .hero-chips {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero::after {
+    display: none;
+  }
+
+  .hero-chips {
+    row-gap: 10px;
+  }
+
+  .hero-chips span {
+    padding: 0 11px;
+  }
+
+  /* 换行后竖线会错位，窄屏改用间距区分 */
+  .hero-chips span + span::before {
+    display: none;
+  }
+
+  .card {
+    padding: 24px 22px;
+  }
+}
+
+/* ---------- 尊重减少动效偏好 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .member,
+  .avatar,
+  .hero-seal {
+    transition: none !important;
+    transform: none !important;
+  }
+}
