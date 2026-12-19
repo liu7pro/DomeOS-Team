@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="de" data-color-mode="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DomeOS Team — Fokus auf Verschlankung und Optimierung von Windows</title>
+<meta name="description" content="Das DomeOS Team ist ein Team, das sich auf die Verschlankung und Optimierung von Windows spezialisiert hat, und der Vorläufer von DomeOS Technology; zu seinen Werken gehören DomeOS-Next, FireflyOS und Dome AI." />
+<meta name="theme-color" content="#0e0b08" id="themeColor" />
+<meta name="color-scheme" content="dark light" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="DomeOS Team — Fokus auf Verschlankung und Optimierung von Windows" />
+<meta property="og:description" content="Wir senken die Windows-Systemlast so weit wie möglich, ohne die Funktionen zu beeinträchtigen." />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('team-theme');
+      var mode = saved === 'light' || saved === 'dark'
+        ? saved
+        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      document.documentElement.setAttribute('data-color-mode', mode);
+    } catch (e) {}
+  })();
+</script>
+<style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
+<link rel="stylesheet" href="../assets/style.css?v=13" />
+<link rel="stylesheet" href="../assets/theme.css?v=11" />
+<link rel="stylesheet" href="../assets/evolve.css?v=4" />
+<link rel="stylesheet" href="../assets/glass-finish.css?v=2" />
+<link rel="stylesheet" href="../assets/refine.css?v=2" />
+<link rel="alternate" hreflang="zh-CN" href="https://liu7pro.github.io/DomeOS-Team/">
+<link rel="alternate" hreflang="en" href="https://liu7pro.github.io/DomeOS-Team/en/">
+<link rel="alternate" hreflang="ja" href="https://liu7pro.github.io/DomeOS-Team/ja/">
+<link rel="alternate" hreflang="ko" href="https://liu7pro.github.io/DomeOS-Team/ko/">
+<link rel="alternate" hreflang="es" href="https://liu7pro.github.io/DomeOS-Team/es/">
+<link rel="alternate" hreflang="fr" href="https://liu7pro.github.io/DomeOS-Team/fr/">
+<link rel="alternate" hreflang="de" href="https://liu7pro.github.io/DomeOS-Team/de/">
+<link rel="alternate" hreflang="ru" href="https://liu7pro.github.io/DomeOS-Team/ru/">
+<link rel="alternate" hreflang="zh-TW" href="https://liu7pro.github.io/DomeOS-Team/zh-TW/">
+<link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Team/">
+<link rel="stylesheet" href="../assets/kit/kit.css">
+</head>
+<body>
+
+<div class="page-curtain" aria-hidden="true"></div>
+
+<div class="bg-scene" aria-hidden="true">
+  <span class="orb o1"></span>
+  <span class="orb o2"></span>
+</div>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="#" aria-label="DomeOS Team-Startseite">
+      <img class="mark" src="../assets/logo.svg" alt="" />
+      <span>DomeOS Team</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Hauptnavigation">
+      <span class="nav-hover" aria-hidden="true"></span>
+      <a href="https://liu7pro.github.io/FireflyOS/de/">FireflyOS</a>
+      <a href="https://liu7pro.github.io/DomeOS-Next/de/">DomeOS-Next</a>
+      <a href="https://liu7pro.github.io/DomeAI/de/">Dome AI</a>
+      <a href="#products">Werke</a>
+      <a href="#people">Über</a>
+      <a href="#contact">Kontakt</a>
+      <a class="nav-privacy" href="legal.html" aria-label="Nutzungsbedingungen und Datenschutzerklärung">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 4.5-3.4 8.6-8 9.5C7.4 20.6 4 16.5 4 12V7l8-4z" /><path d="m9 12 2 2 4-4" /></svg>
+        Datenschutz
+      </a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Zwischen hellem und dunklem Modus wechseln" aria-pressed="false">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" />
+        </svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.6 8.6 0 1 0 10.8 10.8Z" />
+        </svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#products">Werke kennenlernen</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">
+        <img src="../assets/logo.svg" alt="" />
+        <b>DomeOS Technology</b> Vorläufer
+      </div>
+      <h1>DomeOS Team</h1>
+      <p class="lead">
+        Fokus auf Verschlankung und Optimierung von Windows.<br />
+        Wir tun unser Bestes, um<strong>die Systemlast senken, ohne die Funktionen zu beeinträchtigen</strong>.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">Unsere Werke kennenlernen</a>
+        <a class="btn btn-ghost" href="#people">Über</a>
+        <a class="btn btn-ghost" href="#contact">Kontakt</a>
+      </div>
+
+      <div class="hero-chips">
+        <span>Verschlankung und Optimierung</span>
+        <span>Kernfunktionen bleiben erhalten</span>
+        <span>Möge diese Reise am Ende zu den Sternen führen</span>
+      </div>
+
+      <div class="showcase reveal">
+        <span class="hero-seal" aria-hidden="true"><b>DomeOS</b><em>TEAM</em></span>
+        <div class="showcase-head">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="showcase-title">DomeOS Team · Team-Info</span>
+        </div>
+        <div class="showcase-body">
+          <div class="spec-row"><span>Positionierung</span><b>Windows verschlanken und optimieren</b></div>
+          <div class="spec-row"><span>Vorläufer</span><b>DomeOS Technology</b></div>
+          <div class="spec-row"><span>Werke</span><b><em>DomeOS-Next</em> · <em>FireflyOS</em> · <em>Dome AI</em></b></div>
+          <div class="spec-row"><span>Kontakt</span><b>DomeOS-Team@outlook.com</b></div>
+          <div class="spec-row"><span>Credo</span><b>Möge diese Reise am Ende zu den Sternen führen.</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What We Do</span>
+        <h2 class="section-title">Das System leichter machen, nicht ärmer</h2>
+        <p class="section-sub">Verschlanken heißt nicht, Funktionen zu streichen, sondern jede Ressource dort einzusetzen, wo sie wirklich gebraucht wird.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="card-index">01</span>
+          <h3>Verschlankung</h3>
+          <p>Redundante Vorinstallationen und unnötige Hintergrunddienste werden entfernt, was Startzeit und dauerhafte Systemlast verringert.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-index">02</span>
+          <h3>Beibehalten</h3>
+          <p>Kernfunktionen, Treiber und Update-Fähigkeit bleiben vollständig erhalten, die normale Nutzung wird nicht beeinträchtigt.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card-index">03</span>
+          <h3>Wartung</h3>
+          <p>Versionen und Feedback werden laufend verfolgt, Änderungen bleiben klein und stabil.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Products</span>
+        <h2 class="section-title">Unsere Werke</h2>
+        <p class="section-sub">Von der Systemverschlankung bis zur Desktop-KI: alles verschiedene Wege zum selben Ziel.<a href="https://cangqiongya.github.io/" target="_blank" rel="noopener">DomeOS App-Store durchsuchen →</a></p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card product-card reveal">
+          <div class="product-top">
+            <img src="../assets/fireflyos.svg" alt="" />
+            <h3>FireflyOS</h3>
+            <span class="state">Bereits veröffentlicht</span>
+          </div>
+          <p>Die verschlankte und optimierte Version für Windows 7 / 8.1 / 10 / 11 lässt ältere Geräte wieder leuchten.</p>
+          <a class="product-link" href="https://liu7pro.github.io/FireflyOS/de/">Offizielle Website besuchen →</a>
+        </article>
+
+        <article class="card product-card reveal">
+          <div class="product-top">
+            <img src="../assets/domeos-next.svg" alt="" />
+            <h3>DomeOS-Next</h3>
+            <span class="state">Bereits veröffentlicht</span>
+          </div>
+          <p>Ein Verschlankungskonzept für die neue Windows-Generation, das die Systemlast senkt und die Funktionen erhält.</p>
+          <a class="product-link" href="https://liu7pro.github.io/DomeOS-Next/de/">Offizielle Website besuchen →</a>
+        </article>
+
+        <article class="card product-card reveal">
+          <div class="product-top">
+            <img src="../assets/domeos-ai.svg" alt="" />
+            <h3>Dome AI</h3>
+            <span class="state">Bereits veröffentlicht</span>
+          </div>
+          <p>Der native Windows-Client für AI Agents, basierend auf WinUI 3 und Windows App SDK.</p>
+          <a class="product-link" href="https://liu7pro.github.io/DomeAI/de/">Offizielle Website besuchen →</a>
+        </article>
+
+        <article class="card product-card reveal">
+          <div class="product-top">
+            <img src="../assets/logo.svg" alt="" />
+            <h3>DomeOS App-Store</h3>
+            <span class="state">App-Store</span>
+          </div>
+          <p>Apps und Tools der DomeOS-Reihe entdecken und herunterladen.</p>
+          <a class="product-link" href="https://cangqiongya.github.io/" target="_blank" rel="noopener">Zum App-Store →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="people">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Contributors</span>
+        <h2 class="section-title">Menschen, die gemeinsam etwas schaffen</h2>
+        <p class="section-sub">Danke an alle, die DomeOS entwickelt, beraten und unterstützt haben.</p>
+      </div>
+
+      <div class="members">
+        <a class="member reveal" href="https://space.bilibili.com/1834614293" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/wslaoliu7a.jpg" alt="" /></span>
+          <div><b>wslaoliu7a</b><span>Entwickler von DomeOS-Next &amp; FireflyOS 10/11</span></div>
+        </a>
+        <a class="member reveal" href="https://space.bilibili.com/1227511340" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/vmwarely14.jpg" alt="" /></span>
+          <div><b>VMwareLY14</b><span>Entwickler von FireflyOS 7/8.1</span></div>
+        </a>
+        <a class="member reveal" href="https://space.bilibili.com/1995157657" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/cangqiong01.jpg" alt="" /></span>
+          <div><b>CangQiong01</b><span>Bekanntestes Werk: DomeOS-2301</span></div>
+        </a>
+        <a class="member reveal" href="https://space.bilibili.com/3493112219437191" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/szyiye.jpg" alt="" /></span>
+          <div><b>szyiye</b><span>Vorschläge für FireflyOS &amp; DomeOS-Next einreichen</span></div>
+        </a>
+        <a class="member reveal" href="https://space.bilibili.com/1614911881" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/legspcpd.jpg" alt="" /></span>
+          <div><b>LegspCpd</b><span>Anbieter pan.legspcpd.top</span></div>
+        </a>
+        <a class="member reveal" href="https://github.com/Fantasy-XY808" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/fantasy-xy808.jpg" alt="" /></span>
+          <div><b>Fantasy-XY808</b><span>Entwickler der Soto Player-Community</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="special-thanks">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Special Thanks</span>
+        <h2 class="section-title">Besonderer Dank</h2>
+        <p class="section-sub">Danke an die Freunde, die DomeOS mit Tools und Materialien unterstützt haben.</p>
+      </div>
+
+      <div class="members">
+        <a class="member reveal" href="https://space.bilibili.com/449530793" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/elevator5500ap.jpg" alt="" /></span>
+          <div><b>Elevator5500ap</b><span>Unterstützung von Themenpaketen</span></div>
+        </a>
+        <a class="member reveal" href="https://space.bilibili.com/3494369573210315" target="_blank" rel="noopener">
+          <span class="avatar"><img src="../assets/people/fengxinzi.jpg" alt="" /></span>
+          <div><b>风信子_official</b><span>Transparenz-Tool für das Kontextmenü / appx-Anleitung</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="quote reveal">
+        <p>Möge diese Reise am Ende zu den Sternen führen.</p>
+        <span>DomeOS Team</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-panel reveal">
+        <img src="../assets/logo.svg" alt="" />
+        <div class="cta-text">
+          <h2>Sprechen Sie mit uns</h2>
+          <p>Das DomeOS Team hat noch vieles zu verbessern; Feedback und Vorschläge sind willkommen.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="mailto:DomeOS-Team@outlook.com">E-Mail senden</a>
+          <a class="btn btn-ghost" href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=lsKOJb8erMGhbsJXod%2B0XTAJxQ8RF/%2BQDX3nmfKz8e3SiW0r%2B7hkaf/28XpO9nh5&amp;busi_data=eyJncm91cENvZGUiOiIxMDQ5NTQyNDIwIiwidG9rZW4iOiJ4a1FiQUh0Q21RVmZxanIxY2dqbWt4aGc0bFlTWHdSUWsyQXdObTZ2cWdiSGEwT052ZmpMKzJ1WmozRFE4NWJEIiwidWluIjoiMTEwMTA5MzIwMyJ9&amp;data=-XsAtAnDk5faXxqsnAo9xvDbPF-DuU3LQBIiDjzuflaYwJnzTMtLfC0toC08eZRQzPF8kByGo5tEKezTOdJegwe347--ObzlwH6d-yCqGNU&amp;svctype=5&amp;tempid=h5_group_info" target="_blank" rel="noopener">QQ-Gruppe beitreten</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#">
+        <img class="mark" src="../assets/logo.svg" alt="" />
+        <span>DomeOS Team</span>
+      </a>
+      <p>Ein Team, das sich auf die Verschlankung und Optimierung von Windows konzentriert, der Vorläufer von DomeOS Technology.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Produkte</h4>
+      <a href="https://liu7pro.github.io/FireflyOS/de/">FireflyOS</a>
+      <a href="https://liu7pro.github.io/DomeOS-Next/de/">DomeOS-Next</a>
+      <a href="https://liu7pro.github.io/DomeAI/de/">Dome AI</a>
+      <a href="https://cangqiongya.github.io/" target="_blank" rel="noopener">DomeOS App-Store</a>
+    </div>
+    <div class="footer-col">
+      <h4>Ressourcen</h4>
+      <a href="https://github.com/liu7pro/DomeOS-Team" target="_blank" rel="noopener">GitHub-Repository</a>
+      <a href="https://github.com/liu7pro/DomeOS-Team/issues" target="_blank" rel="noopener">Problemmeldungen</a>
+    </div>
+    <div class="footer-col">
+      <h4>Über</h4>
+      <a href="about.html">Über das Team</a>
+      <a href="legal.html">Nutzungsbedingungen und Datenschutz</a>
+      <a href="mailto:DomeOS-Team@outlook.com">Kontakt</a>
+    </div>
+    <div class="footer-col">
+      <h4>Partnerlinks</h4>
+      <a href="https://liu7pro.github.io/FireflyOS/de/">FireflyOS-Website</a>
+      <a href="https://www.legspcpd.top/" target="_blank" rel="noopener">Blog von LegspCpd</a>
+      <a href="https://blog.szyiye.cn" target="_blank" rel="noopener">Blog von szyiye</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <div class="footer-legal">
+      <a href="legal.html">Datenschutz</a>
+      <a href="legal.html">Nutzungsbedingungen</a>
+      <a href="about.html">Marken</a>
+      <a href="index.html">© <span id="year">2026</span> DomeOS Team</a>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=15"></script>
+<script src="../assets/glass-pointer.js?v=1"></script>
+<script src="../assets/kit/kit.js" data-site-root="/DomeOS-Team/" defer></script>
+</body>
+</html>
