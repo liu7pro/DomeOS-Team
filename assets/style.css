@@ -462,21 +462,10 @@ button { font: inherit; color: inherit; background: none; border: none; }
   transition: border-color 0.3s, transform 0.3s var(--ease), background 0.3s;
   overflow: hidden;
 }
-.card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 0%), var(--accent-soft), transparent 65%);
-  opacity: 0;
-  transition: opacity 0.3s;
-  pointer-events: none;
-}
 .card:hover {
   border-color: var(--accent-line);
   transform: translateY(-4px);
 }
-.card:hover::after { opacity: 1; }
 .card > * { position: relative; z-index: 1; }
 .card-index {
   display: inline-flex;
