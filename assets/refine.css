@@ -348,3 +348,125 @@ html[data-color-mode="light"] .hero::after {
     transform: none !important;
   }
 }
+
+/* ============================================================
+   色彩层级补强
+   此前整站偏灰：品牌橙只出现在小图标上。
+   这里把它提到主按钮、标题渐变与 Hero 光幕上，建立视觉重心。
+   ============================================================ */
+
+/* ---------- Hero 光幕：让顶部不再是纯色底 ---------- */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -140px;
+  left: 50%;
+  width: 1040px;
+  height: 560px;
+  margin-left: -520px;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+      520px 280px at 50% 44%,
+      var(--accent-soft),
+      transparent 72%
+    ),
+    radial-gradient(
+      400px 220px at 26% 30%,
+      rgba(217, 154, 62, 0.12),
+      transparent 70%
+    );
+  filter: blur(26px);
+}
+
+/* ---------- 标题：品牌色渐变 ---------- */
+.hero h1 {
+  background: linear-gradient(
+    180deg,
+    var(--text) 32%,
+    color-mix(in srgb, var(--accent) 62%, transparent) 128%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-title {
+  background: linear-gradient(
+    180deg,
+    var(--text) 40%,
+    color-mix(in srgb, var(--accent) 48%, transparent) 124%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- 主按钮：全站唯一的高饱和元素 ---------- */
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 16px 36px -16px var(--accent-line),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease,
+    filter 0.25s ease;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 22px 44px -16px var(--accent-line),
+    inset 0 1px 0 rgba(255, 255, 255, 0.36);
+}
+
+/* ---------- 卡片序号：品牌色实底，强调编号 ---------- */
+.card-index {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ---------- 印章：品牌色更明确 ---------- */
+.hero-seal {
+  border-color: var(--accent-line);
+}
+
+/* ---------- 产品卡链接：品牌色 ---------- */
+.product-card .product-link {
+  color: var(--accent);
+}
+
+/* ---------- 结尾 CTA：品牌色光晕 ---------- */
+.cta-panel {
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-panel::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 820px;
+  height: 380px;
+  margin: -190px 0 0 -410px;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    var(--accent-soft),
+    transparent 70%
+  );
+  filter: blur(20px);
+}
+
+@media (max-width: 560px) {
+  .hero::before {
+    width: 680px;
+    margin-left: -340px;
+  }
+}
