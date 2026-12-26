@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-color-mode="dark">
+<html lang="zh-CN" data-color-mode="light">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>DomeOS Team — 专注精简与优化 Windows</title>
 <meta name="description" content="DomeOS Team 是一个专注于精简与优化 Windows 的团队，是 DomeOS Technology 的前身，作品包括 DomeOS-Next、FireflyOS 与 DomeDuet。" />
-<meta name="theme-color" content="#0e0b08" id="themeColor" />
-<meta name="color-scheme" content="dark light" />
+<meta name="theme-color" content="#ffffff" id="themeColor" />
+<meta name="color-scheme" content="light dark" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="DomeOS Team — 专注精简与优化 Windows" />
 <meta property="og:description" content="我们尽可能在不影响功能的情况下降低 Windows 的占用。" />
@@ -17,12 +17,12 @@
       var saved = localStorage.getItem('team-theme');
       var mode = saved === 'light' || saved === 'dark'
         ? saved
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       document.documentElement.setAttribute('data-color-mode', mode);
     } catch (e) {}
   })();
 </script>
-<style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
+<style>html{background:#ffffff}html[data-color-mode="dark"]{background:#111111}</style>
 <link rel="stylesheet" href="assets/style.css?v=13" />
 <link rel="stylesheet" href="assets/theme.css?v=11" />
 <link rel="stylesheet" href="assets/evolve.css?v=4" />
@@ -39,6 +39,7 @@
 <link rel="alternate" hreflang="zh-TW" href="https://liu7pro.github.io/DomeOS-Team/zh-TW/">
 <link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Team/">
 <link rel="stylesheet" href="assets/kit/kit.css">
+<link rel="stylesheet" href="assets/ms-unify.css?v=1" />
 </head>
 <body>
 

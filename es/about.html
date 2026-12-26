@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es" data-color-mode="dark">
+<html lang="es" data-color-mode="light">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Acerca de DomeOS Team — DomeOS Team</title>
 <meta name="description" content="DomeOS Team es un equipo especializado en simplificar y optimizar Windows; es el predecesor de DomeOS Technology y actualmente ya están disponibles DomeOS-Next y FireflyOS." />
-<meta name="theme-color" content="#0e0b08" id="themeColor" />
-<meta name="color-scheme" content="dark light" />
+<meta name="theme-color" content="#ffffff" id="themeColor" />
+<meta name="color-scheme" content="light dark" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Acerca de DomeOS Team" />
 <meta property="og:description" content="Un equipo especializado en simplificar y optimizar Windows, predecesor de DomeOS Technology." />
@@ -17,12 +17,12 @@
       var saved = localStorage.getItem('team-theme');
       var mode = saved === 'light' || saved === 'dark'
         ? saved
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       document.documentElement.setAttribute('data-color-mode', mode);
     } catch (e) {}
   })();
 </script>
-<style>html{background:#0e0b08}html[data-color-mode="light"]{background:#f6efe2}</style>
+<style>html{background:#ffffff}html[data-color-mode="dark"]{background:#111111}</style>
 <link rel="stylesheet" href="../assets/style.css?v=13" />
 <link rel="stylesheet" href="../assets/theme.css?v=11" />
 <link rel="stylesheet" href="../assets/evolve.css?v=3" />
@@ -38,6 +38,7 @@
 <link rel="alternate" hreflang="zh-TW" href="https://liu7pro.github.io/DomeOS-Team/zh-TW/about.html">
 <link rel="alternate" hreflang="x-default" href="https://liu7pro.github.io/DomeOS-Team/about.html">
 <link rel="stylesheet" href="../assets/kit/kit.css">
+<link rel="stylesheet" href="../assets/ms-unify.css?v=1" />
 </head>
 <body>
 

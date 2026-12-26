@@ -17,7 +17,7 @@
       themeBtn.setAttribute("aria-pressed", light ? "true" : "false");
       themeBtn.setAttribute("aria-label", light ? "切换到深色模式" : "切换到浅色模式");
     }
-    if (themeMeta) themeMeta.setAttribute("content", light ? "#f6efe2" : "#0e0b08");
+    if (themeMeta) themeMeta.setAttribute("content", light ? '#ffffff' : '#111111');
   }
 
   if (themeBtn) {
